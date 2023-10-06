@@ -16,7 +16,7 @@ Currently when quantifying extracted DNA there has been a common trend of a low 
 o	All solution should be stored in clean jars free of DNase and RNase.
 
 	# Preparation Instructions
-1.	Complete all steps in Dead Air box following [[Dead Air Box S.O.P]]
+1.	Complete all steps in Dead Air box following [[Dead Air Box]]
 2.	Thaw out previously extracted DNA (eg. 50 ul). Mix with vortex then spin down with centrifuge
 3.	Add 1/10th of initial volume of 3M Sodium Acetate (eg. 5 ul) 
 4.	Add 2.5 of total volume of -20˚C of 95 % ethanol (eg. 135.5 ul)
