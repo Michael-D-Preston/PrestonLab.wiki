@@ -1,0 +1,1 @@
+Want to know more about the theory behind metabarcoding? Read this [A metagenomic manifesto](https://angusball.github.io/PrestonLab/A Metagenomic Manifesto.html)
