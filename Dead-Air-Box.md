@@ -9,8 +9,8 @@ The dead air box is really easy to use and aims to reduce the amount of DNA cont
 1. 70% ethanol
 
 # Procedure
-2. Spray dead air box with 10 % bleach 
-2. Wait 10 minutes
-2. Spray with 70 % ethanol 
-2. Cover dead air box and turn on UV light in dead air box for 20 minutes. 
-2. After 20 min the dead air box is ready for use
+1. Spray dead air box with 10 % bleach 
+1. Wait 10 minutes
+1. Spray with 70 % ethanol 
+1. Cover dead air box and turn on UV light in dead air box for 20 minutes. 
+1. After 20 min the dead air box is ready for use
