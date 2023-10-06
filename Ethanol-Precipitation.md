@@ -1,6 +1,7 @@
-## Kenzie Chilcott and Angus Ball
+By Kenzie Chilcott and Angus Ball
 
-Goal: Once a DNA extraction is complete an Ethanol precipitation  (EtOH PPT) is a common technique to purify and concentrate DNA
+# Introduction
+Once a DNA extraction is complete an Ethanol precipitation  (EtOH PPT) is a common technique to purify and concentrate DNA
 
 EtOH PPT is used to eliminate the solvation shell surrounding the nucleic acid, such as phenols and guanidium chloride. 
 
