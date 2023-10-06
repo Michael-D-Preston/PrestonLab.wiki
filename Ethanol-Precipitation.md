@@ -1,11 +1,12 @@
-#Kenzie 
+# Kenzie
+
 Goal: Once a DNA extraction is complete an Ethanol precipitation  (EtOH PPT) is a common technique to purify and concentrate DNA
 
 EtOH PPT is used to eliminate the solvation shell surrounding the nucleic acid, such as phenols and guanidium chloride. 
 
 Currently when quantifying extracted DNA there has been a common trend of a low 260/230 ratio when using NORGEN soil DNA extraction kits. That ratio indicates the presence of unwanted organic compounds that may interfere with down-stream processes or proper quantification. Once EtOH PPT is complete the 260/230 ratio should be near 2. The 260/280 ratio is reflective of purity of biomolecule. 1.8 is considered pure for DNA, 2 is considered pure for RNA. Values lower than this suggest protein contamination. See [Assessment of Nucleic Acid Purity](https://assets.thermofisher.com/TFS-Assets/CAD/Product-Bulletins/TN52646-E-0215M-NucleicAcid.pdf) for more information
 
-#What you will need: 
+# What you will need: 
 -	Dead air box (everything will be done inside the dead air box)
 -	Sodium Acetate (3M)
 -	95 % Ethanol at -20˚C 
@@ -21,7 +22,7 @@ o	All solution should be stored in clean jars free of DNase and RNase.
 5.	Mix samples with vortex and spin down using a centrifuge 
 6.	Incubate samples overnight at -20 ˚C 
 
-	#Precipitation
+	# Precipitation
 1.	Centrifuge samples at max speed (21380 rcf) at 4˚C for 30 minutes 
 2.	Removed supernatant 
 3.	Add 0.5 mL of 4˚C 70 % Ethanol
