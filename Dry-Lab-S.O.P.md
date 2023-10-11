@@ -5,6 +5,7 @@
 # E
 # F
 ## [[FUNGuild importing Data]]
-## [[FUNGuild Relative Abundance Graphs]]
 # P
 ## [[Making a Phyloseq Object]]
+# R
+## [[Relative Abundance Graphs]]
