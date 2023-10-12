@@ -11,6 +11,6 @@ Sweet you completed DADA2 and all it entails! Time for data analysis.
 -> [[Making a Phyloseq Object]]
 A. Hey do you like Fun and or guilds? if you want to use FUNGuild go read how to make a phyloseq object and then go here
 -> [[FUNGuild importing Data]]
-
+A.frgf
 
 1. Sweet! After
