@@ -10,5 +10,5 @@
 # P
 ## [[Making a Phyloseq Object]]
 # R
-## [[Removing samples and taxa from your phyloseq object]]
+## [[Removing samples and taxa and saving your phyloseq object]]
 ## [[Relative Abundance Graphs]]
