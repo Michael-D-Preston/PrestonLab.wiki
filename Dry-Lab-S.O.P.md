@@ -1,5 +1,6 @@
 # **--> [[Read me for order of operations]] <--**
 # A
+## [[Alpha Diversity measurements and tests]]
 # B
 # C
 # D
@@ -9,4 +10,5 @@
 # P
 ## [[Making a Phyloseq Object]]
 # R
+## [[Removing samples and taxa from your phyloseq object]]
 ## [[Relative Abundance Graphs]]
