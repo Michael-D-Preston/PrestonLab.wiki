@@ -16,7 +16,7 @@ Sweet you completed DADA2 and all it entails! Time for data analysis.
 1. Sweet! After making a phyloseq object go make a relative abundance graph of a high level domain like kingdom or phylum. Do NOT hide samples under <1% abundance.
    - [[Relative Abundance Graphs]]
    - Was there stuff in there that shouldnt be? I know I had bug samples in my fungal DNA, you might also have plant DNA in your 16S sequences. Decide if you really want those samples/taxa to exist. If not go here
-     - [[Removing samples and taxa from your phyloseq object]]
+     - [[Removing samples and taxa and saving your phyloseq object]]
 
 1. Now you can make a relative abundance graph for real with all the bells and whistles you like!
    - [[Relative Abundance Graphs]]
