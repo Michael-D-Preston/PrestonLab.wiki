@@ -8,9 +8,9 @@ Welcome to the dry lab procedures page! I'm doing my best to make things logical
 # Processed data and Data analysis
 Sweet you completed DADA2 and all it entails! Time for data analysis.
 1. First you must make a phyloseq object Making a Phyloseq Object]], this is how your data is "held" for data analysis programs
--> [[Making a Phyloseq Object]]
-A. Hey do you like Fun and or guilds? if you want to use FUNGuild go read how to make a phyloseq object and then go here
--> [[FUNGuild importing Data]]
-A.frgf
+   - [[Making a Phyloseq Object]]
+   - Hey do you like Fun and or guilds? if you want to use FUNGuild go read how to make a phyloseq object and then go here
+     - [[FUNGuild importing Data]]
+
 
 1. Sweet! After
