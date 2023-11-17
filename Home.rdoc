@@ -1,6 +1,7 @@
 Welcome to the PrestonLab wiki!
 
 We operate at the University of Northern British Columbia, in British Columbia, Canada.
+This is a slow W.I.P of the current methods we use in the lab. Incomplete information will be updated in time!
 
 [[Wet Lab S.O.P]]
 
