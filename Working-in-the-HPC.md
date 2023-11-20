@@ -28,4 +28,5 @@ You are on a linux cluster, its a different operating system like windows or mac
 
 So where are you?
 > pwd
+
 > /home/'name' 
