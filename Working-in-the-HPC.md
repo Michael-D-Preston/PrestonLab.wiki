@@ -21,6 +21,7 @@ And if you want to leave the HPC, again just type
 Depending on whos online with you, different compute's will be busy
 type
 > sinfo
+
 to see if any of the compute clusters are active (and then don't choose to go to that one)
 All of the clusters are idle rn for me
 
@@ -37,6 +38,7 @@ So where are you?
 You are in the home directory, and just like being in the central brain, you don't want to store or do stuff here.
 Go to your research folder!
 > cd /data/researchHome/'name'/
+
 any cool files in here?
 > ls
 
@@ -57,9 +59,12 @@ On a mac? (boo) Follow the directions under mount 'researchHome' locally [Here](
 Finally time to run R, and know we are getting old school command line R, not any cringe R studio kinda stuff. 
 First load gnu8
 > module load gnu8
+
 Then load R
 > module load R
+
 Then run R
 > R
+
 And you're in! you can now act like this is R (because it is!)
 I'll see you next episode when I figure out how to run R and the data2 pipeline!
