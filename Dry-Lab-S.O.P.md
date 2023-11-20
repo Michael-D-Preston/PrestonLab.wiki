@@ -7,6 +7,9 @@
 # E
 # F
 ## [[FUNGuild importing Data]]
+# G
+## [[Getting data off Genome Quebec]]
+## [[Getting UNBC HPC access]]
 # P
 ## [[Making a Phyloseq Object]]
 # R
