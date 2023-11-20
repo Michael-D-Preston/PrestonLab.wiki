@@ -9,8 +9,8 @@ Welcome to the dry lab procedures page! I'm doing my best to make things logical
 # Starting from raw data
 1. So you just got some data? [[Getting data off Genome Quebec]]
 1. You think your computer has the beans to do what needs to be done? Time to get on unbc's high performance computer
-   -[[getting UNBC HPC access]]
-   -[[Working in the HPC]]
+   - [[getting UNBC HPC access]]
+   - [[Working in the HPC]]
 
 # Processed data and Data analysis
 Sweet you completed DADA2 and all it entails! Time for data analysis.
