@@ -49,6 +49,7 @@ Nothing! ugh
 You can download WinSCP to move files into the HPC. I haven't done this so idk how it works, or you can use in windows built in functionalities.
 Open windows folders, go to "this PC", there are three dots click em, and then click "map network drive", in folder write
 > \\research-files.unbc.ca\researchHome\'username'
+
 Finish
 Now you should be able to put files here and then see them in your research space!
 
