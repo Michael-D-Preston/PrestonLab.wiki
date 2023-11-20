@@ -10,6 +10,7 @@ How familiar are you with the nervous system of a cephalopod? Octopi have 9 brai
 > ssh compute1
 
 >['name'@compute1]$
+
 to go to arm brain 1 (There are 16 compute clusters total. 
 Sweet! What if you don't want to be in compute1?
 > exit
