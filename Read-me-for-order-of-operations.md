@@ -11,6 +11,7 @@ Welcome to the dry lab procedures page! I'm doing my best to make things logical
 1. You think your computer has the beans to do what needs to be done? Time to get on unbc's high performance computer
    - [[Getting UNBC HPC access]]
    - [[Working in the HPC]]
+   - [[DAD2]]
 
 # Processed data and Data analysis
 Sweet you completed DADA2 and all it entails! Time for data analysis.
