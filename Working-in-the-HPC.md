@@ -69,3 +69,8 @@ Then run R
 
 And you're in! you can now act like this is R (because it is!)
 I'll see you next episode when I figure out how to run R and the data2 pipeline!
+
+
+
+# Command line
+As a side point you'll be working in the HPC using command line, and its a linux machine, therefore go read this [tutorial](http://korflab.ucdavis.edu/bootcamp.html) on the basics of moving around and working in a linux system
