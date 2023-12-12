@@ -28,7 +28,7 @@ All of the clusters are idle rn for me
 So I will go to compute1 for the next couple things.
 
 # Penguins and moving around 
-You are on a linux cluster, its a different operating system like windows or mac, and you only get command line functionality. I'm gonna assume you know the common linux commands to move around and create files but if not [here you go](https://www.guru99.com/linux-commands-cheat-sheet.html?gpp&gpp_sid) 
+You are on a linux cluster, its a different operating system like windows or mac, and you only get command line functionality. I'm gonna assume you know the common linux commands to move around and create files but if not [here you go](https://www.guru99.com/linux-commands-cheat-sheet.html?gpp&gpp_sid), and yknow what just do this [tutorial](http://korflab.ucdavis.edu/bootcamp.html)  
 
 So where are you?
 > pwd
@@ -72,5 +72,3 @@ I'll see you next episode when I figure out how to run R and the data2 pipeline!
 
 
 
-# Command line
-As a side point you'll be working in the HPC using command line, and its a linux machine, therefore go read this [tutorial](http://korflab.ucdavis.edu/bootcamp.html) on the basics of moving around and working in a linux system
