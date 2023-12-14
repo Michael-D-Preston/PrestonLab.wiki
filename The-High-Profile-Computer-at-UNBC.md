@@ -1,5 +1,8 @@
 # Introduction
-Sweet you just got HPC access! We need this powerful computing power to run the DADA2 pipeline, after that you're on your own with your baby computer.
+Hi! Genome Quebec gave us a bunch of data and my baby little computer isnt cool enough to process it all in a meaningful amount of time so I (we) need something a bit bigger...
+
+# Getting HPC access 
+You'll need UNBC high profile computer (HPC) access, go [here](https://web.unbc.ca/~hpcweb/) and request access 
 
 # Getting into the HPC
 First and foremost, be in the UNBC wifi - I know it sucks but all this won't work unless you are. What if you're not at the university you say!? well [load up a unbc desktop on a VPN](https://www2.unbc.ca/information-technology-services/vpn) and then follow along. 
@@ -28,7 +31,7 @@ All of the clusters are idle rn for me
 So I will go to compute1 for the next couple things.
 
 # Penguins and moving around 
-You are on a linux cluster, its a different operating system like windows or mac, and you only get command line functionality. I'm gonna assume you know the common linux commands to move around and create files but if not [here you go](https://www.guru99.com/linux-commands-cheat-sheet.html?gpp&gpp_sid), and yknow what just do this [tutorial](http://korflab.ucdavis.edu/bootcamp.html)  
+You are on a linux cluster, its a different operating system like windows or mac, and you only get command line functionality. I'm gonna assume you know the common linux commands to move around and create files but if not [here you go](https://www.guru99.com/linux-commands-cheat-sheet.html?gpp&gpp_sid), and yknow what just do this [tutorial](http://korflab.ucdavis.edu/bootcamp.html) but honestly this [tutorial](https://wgpages.netlify.app/bash/) is really good too and has alot of indepth commands  
 
 So where are you?
 > pwd
