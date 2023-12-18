@@ -47,3 +47,14 @@ sinfo
 ```
 ssh computer1
 ```
+- Lets load up R
+```
+module load gnu8
+module load R
+R
+```
+
+
+
+
+
