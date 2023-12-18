@@ -4,8 +4,9 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 # quick reference to how I'll format this document
 - This is the step
 
-	this is the code you run
-	test
+```
+This is the code you'll run, note the copy button --->
+```
 
 > This is the output
 
@@ -13,11 +14,6 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 	- These are bonus facts that I want to say, 
 	- or sub steps
 
-```
-function test() {
-  console.log("This code will have a copy button to the right of it");
-}
-```
 
 # The Protocol
 
