@@ -5,12 +5,12 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 
 1) Login to UNBC's VPN with [global protect portal](https://www2.unbc.ca/information-technology-services/vpn)
 1) Move your data onto the HPC
-  1) On windows go to \"This PC\"
-  1) Click the three dots
-  1) Click map network drive
-  1) the folder is \\\\research-files.unbc.ca\researchHome\\\'username\'
-  1) Move your folder containing your demultiplexed sample data here
-  1) NO spaces or -dashes
+  - On windows go to \"This PC\"
+  - Click the three dots
+  - Click map network drive
+  - the folder is \\\\research-files.unbc.ca\researchHome\\\'username\'
+  - Move your folder containing your demultiplexed sample data here
+  - NO spaces or -dashes
 1) test
-  1)
-  1)
+  -
+  -
