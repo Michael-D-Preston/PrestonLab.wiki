@@ -12,7 +12,8 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 	- Move your folder containing your demultiplexed sample data here
 	- NO spaces or -dashes
 1) login to PuTTY, username is \'username\'@klinaklini.unbc.ca
-1) Run 
+1) Run
+
 '''
 sinfo
 '''
