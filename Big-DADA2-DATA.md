@@ -13,9 +13,9 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 	- NO spaces or -dashes
 1) login to PuTTY, username is \'username\'@klinaklini.unbc.ca
 1) Run 
->. sinfo
+> sinfo
 
 	- If some compute clusters are busy (and not \"idle\") Then move to that one
 	- Compute cluster 1 is free for me so
 1) Run 
->. ssh computer1
+> ssh computer1
