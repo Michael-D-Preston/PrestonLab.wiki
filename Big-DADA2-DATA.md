@@ -38,7 +38,7 @@ This is the code you'll run, note the copy button --->
 sinfo
 ```
 > PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST
->defq*        up   infinite     16   idle compute[1-16]
+> defq*        up   infinite     16   idle compute[1-16]
 
 - If some compute clusters are busy (and not \"idle\") Then move to that one
 - Compute cluster 1 is free for me so
