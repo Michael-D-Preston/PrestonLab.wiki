@@ -1,6 +1,12 @@
 # Introduction
 By now you've gone through HPC how to guide, and the DADA2 pipeline on your home computer. This guide aims to be a complete walk through of the process in the HPC. There will be alot of overlap with the steps and explanations so I'll only be explaining the new HPC/full dataset code.
 
+# quick reference to how I'll format this document
+This is the step
+> this is the code you run
+"This is the output, quotes not included"
+	- These are bonus facts that I want to say, or sub steps
+
 # The Protocol
 
 1) Login to UNBC's VPN with [global protect portal](https://www2.unbc.ca/information-technology-services/vpn)
@@ -12,7 +18,12 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 	- Move your folder containing your demultiplexed sample data here
 	- NO spaces or -dashes
 1) login to PuTTY, username is \'username\'@klinaklini.unbc.ca
-1) Run 
+1) Lets check if your data was transported correctly
+> cd /data/researchHome/\'Username\'
+> ls
+"LisaProject"
+	- With our samples in the computer lets get into a compute cluster and start running code!
+1)  Find which compute clusters are available
 > sinfo
 
 	- If some compute clusters are busy (and not \"idle\") Then move to that one
