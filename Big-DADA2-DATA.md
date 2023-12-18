@@ -27,17 +27,22 @@ This is the code you'll run, note the copy button --->
 	- NO spaces or -dashes
 - login to PuTTY, username is \'username\'@klinaklini.unbc.ca
 - Lets check if your data was transported correctly
-> cd /data/researchHome/\'Username\'
-> ls
-"LisaProject"
-	- With our samples in the computer lets get into a compute cluster and start running code!
--  Find which compute clusters are available
-> sinfo
-> 
-PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST
+```
+ cd /data/researchHome/\'Username\'
+ ls
+```
+> LisaProject
+- With our samples in the computer lets get into a compute cluster and start running code!
+- Find which compute clusters are available
+```
+sinfo
+```
+> PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST
 defq*        up   infinite     16   idle compute[1-16]
 
-	- If some compute clusters are busy (and not \"idle\") Then move to that one
-	- Compute cluster 1 is free for me so
-- Run 
-> ssh computer1
+- If some compute clusters are busy (and not \"idle\") Then move to that one
+- Compute cluster 1 is free for me so
+- To move to the compute cluster 
+```
+ssh computer1
+```
