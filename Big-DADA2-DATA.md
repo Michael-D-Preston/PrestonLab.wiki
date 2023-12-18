@@ -12,7 +12,10 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 	- Move your folder containing your demultiplexed sample data here
 	- NO spaces or -dashes
 1) login to PuTTY, username is \'username\'@klinaklini.unbc.ca
-1) Run >sinfo
+1) Run 
+'''
+sinfo
+'''
 	- If some compute clusters are busy (and not \"idle\") Then move to that one
 	- Compute cluster 1 is free for me so
 1) Run >ssh computer1
