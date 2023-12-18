@@ -50,6 +50,9 @@ any cool files in here?
 > :(
 
 Nothing! ugh 
+
+Side point. Copy and paste wont work in the command line prompt, you instead copy normally, but right click to paste
+
 # how to import files into your HPC folder so you can do cool stuff
 You can download WinSCP to move files into the HPC. I haven't done this so idk how it works, or you can use in windows built in functionalities.
 Open windows folders, go to "this PC", there are three dots click em, and then click "map network drive", in folder write
