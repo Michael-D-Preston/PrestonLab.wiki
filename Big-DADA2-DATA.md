@@ -13,6 +13,12 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 	- These are bonus facts that I want to say, 
 	- or sub steps
 
+```
+function test() {
+  console.log("This code will have a copy button to the right of it");
+}
+```
+
 # The Protocol
 
 - Login to UNBC's VPN with [global protect portal](https://www2.unbc.ca/information-technology-services/vpn)
