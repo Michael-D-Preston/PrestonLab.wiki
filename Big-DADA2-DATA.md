@@ -32,6 +32,7 @@ This is the code you'll run, note the copy button --->
  ls
 ```
 > LisaProject
+- Reminder, copy/paste doesn't work in command line, copy like normal, but paste is right click!
 - With our samples in the computer lets get into a compute cluster and start running code!
 - Find which compute clusters are available
 ```
@@ -47,11 +48,43 @@ sinfo
 ```
 ssh computer1
 ```
+- Before starting in R we need to download cutadapt
+```
+wget https://bootstrap.pypa.io/get-pip.py
+python3 get-pip.py --user
+cd .local/bin
+pip install cutadapt
+```
+- This in theory downloads cutadapt but always check
+```
+python3 -m cutadapt --version
+```
+> 3.7
+- The file path for cutadapt is then /home/aball/.local/bin/cutadapt
 - Lets load up R
 ```
 module load gnu8
 module load R
 R
+```
+-Then we need to download our packages!
+```
+install.packages("BiocManager")
+```
+>would you like to use a personal library
+```
+yes
+```
+> Can we install packages into this file?
+```
+yes
+```
+> Please select CRAN mirror
+```
+13
+```
+- Then it installs Bioconductor
+- Time to install DADA2
 ```
 
 
