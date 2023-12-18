@@ -4,12 +4,13 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 # quick reference to how I'll format this document
 - This is the step
 
-	- this is the code you run
+	this is the code you run
 
 > This is the output
 
-	These are bonus facts that I want to say, 
-	or sub steps
+- Step 2
+	- These are bonus facts that I want to say, 
+	- or sub steps
 
 # The Protocol
 
