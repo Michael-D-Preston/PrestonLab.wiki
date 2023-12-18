@@ -2,13 +2,14 @@
 By now you've gone through HPC how to guide, and the DADA2 pipeline on your home computer. This guide aims to be a complete walk through of the process in the HPC. There will be alot of overlap with the steps and explanations so I'll only be explaining the new HPC/full dataset code.
 
 # quick reference to how I'll format this document
-This is the step
+- This is the step
 
-> this is the code you run
+	- this is the code you run
 
-"This is the output, quotes not included"
+> This is the output
 
-	- These are bonus facts that I want to say, or sub steps
+- These are bonus facts that I want to say, 
+	- or sub steps
 
 # The Protocol
 
@@ -28,6 +29,9 @@ This is the step
 	- With our samples in the computer lets get into a compute cluster and start running code!
 -  Find which compute clusters are available
 > sinfo
+> 
+PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST
+defq*        up   infinite     16   idle compute[1-16]
 
 	- If some compute clusters are busy (and not \"idle\") Then move to that one
 	- Compute cluster 1 is free for me so
