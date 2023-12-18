@@ -8,6 +8,8 @@ You'll need UNBC high profile computer (HPC) access, go [here](https://web.unbc.
 First and foremost, be in the UNBC wifi - I know it sucks but all this won't work unless you are. What if you're not at the university you say!? well [load up a unbc desktop on a VPN](https://www2.unbc.ca/information-technology-services/vpn) and then follow along. 
 
 Download [PuTTY](https://www.putty.org/) on your computer. This is a program that allows us to talk into the HPC computer
+In PuTTY under host name enter \'username\'@klinaklini.unbc.ca and click open
+
 
 How familiar are you with the nervous system of a cephalopod? Octopi have 9 brains, a central one and then one for each arm. You have just entered the central brain ['name'@klinaklini]$. It's bad form to run commands or download stuff in the main brain ***Dont import files or run commands in the central ssh***. So we want to go to one of the arm brains. Type in the command prompt:
 > ssh compute1
