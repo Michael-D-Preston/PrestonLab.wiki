@@ -8,8 +8,8 @@ By now you've gone through HPC how to guide, and the DADA2 pipeline on your home
 
 > This is the output
 
-	- These are bonus facts that I want to say, 
-	- or sub steps
+	These are bonus facts that I want to say, 
+	or sub steps
 
 # The Protocol
 
