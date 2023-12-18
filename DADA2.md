@@ -44,7 +44,7 @@ Once you assign taxonomy you'll have to save your data and parse it into a phylo
 # The ...code 
 First you should start off with a test run on just a single sample on your home computer. This'll get you used to the code and I explain whats going on. This is an ITS workflow:
 
-And when you're ready you can use the true script with the correct code when running on the UNBC HPC for ITS sequences:
+And when you're ready you can use the true script with the correct code when running on the UNBC HPC for ITS sequences: [[Big DADA2 DATA]]
 
 18S sequences are a bit different, here are the test and real code chunks:
 
