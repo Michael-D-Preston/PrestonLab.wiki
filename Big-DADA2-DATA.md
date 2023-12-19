@@ -33,6 +33,7 @@ This is the code you'll run, note the copy button --->
 ```
 > LisaProject
 - Reminder, copy/paste doesn't work in command line, copy like normal, but paste is right click!
+- Therefore our data is in /data/researchHome/aball/LisaProject
 - With our samples in the computer lets get into a compute cluster and start running code!
 - Find which compute clusters are available
 ```
@@ -84,9 +85,10 @@ yes
 13
 ```
 - Then it installs Bioconductor
-- Time to install DADA2
+- Then we install devtools
 ```
-
+install.pac
+```
 
 
 
