@@ -70,3 +70,7 @@ Phyloseq:
 
 phyloseq: An R package for reproducible interactive analysis and graphics of microbiome census data. Paul J. McMurdie and Susan
   Holmes (2013) PLoS ONE 8(4):e61217.
+
+Cutadapt:
+
+Martin, M. (2011). Cutadapt removes adapter sequences from high-throughput sequencing reads. EMBnet.journal, 17(1), pp. 10-12. doi:https://doi.org/10.14806/ej.17.1.200
