@@ -52,7 +52,21 @@ And when you're ready you can use the true script with the correct code when run
 For this section please reference:
 Shortread
 
-Morgan M, Anders S, Lawrence M, Aboyoun P, Pagès H, Gentleman R (2009). “ShortRead: a Bioconductor package for input, quality assessment and exploration of high-throughput sequence data.” Bioinformatics, 25, 2607-2608. [doi:10.1093/bioinformatics/btp450](https://doi.org/10.1093/bioinformatics/btp450), http://dx.doi.org10.1093/bioinformatics/btp450
+M. Morgan, S. Anders, M. Lawrence, P. Aboyoun, H. Pag\`es, and R. Gentleman (2009): "ShortRead: a Bioconductor package for input,
+  quality assessment and exploration of high-throughput sequence data". Bioinformatics 25:2607-2608.
 
-BioStrings
+BioStrings:
 
+Pagès H, Aboyoun P, Gentleman R, DebRoy S (2023). _Biostrings: Efficient manipulation of biological strings_.
+  doi:10.18129/B9.bioc.Biostrings <https://doi.org/10.18129/B9.bioc.Biostrings>, R package version 2.68.1,
+  <https://bioconductor.org/packages/Biostrings>.
+
+DADA2:
+
+Callahan BJ, McMurdie PJ, Rosen MJ, Han AW, Johnson AJA, Holmes SP (2016). “DADA2: High-resolution sample inference from Illumina
+  amplicon data.” _Nature Methods_, *13*, 581-583. doi:10.1038/nmeth.3869 <https://doi.org/10.1038/nmeth.3869>.
+
+Phyloseq:
+
+phyloseq: An R package for reproducible interactive analysis and graphics of microbiome census data. Paul J. McMurdie and Susan
+  Holmes (2013) PLoS ONE 8(4):e61217.
