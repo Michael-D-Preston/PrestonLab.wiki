@@ -3,6 +3,11 @@ By Angus Ball
 
 One of the first steps you can do to analyze your data is make some relative abundance graphs. I'll show you how to make bar graphs. The data I use to do this example is from the [[FUNGuild importing Data]] page. Good Luck!
 
+# Theory
+
+Relative abundance graphs are great! But relative abundance graphs can be created in a variety of ways using different transformations and whatnot. We will use a rather standard relative abundance: species reads/total reads in sample. This is because this is rather easy to read and conceptualize for a visual based graph. In our proper statistics we'll use different transformations (i.e. center log transformation).
+
+
 # Link
 
 [Click me... if you dare](https://angusball.github.io/PrestonLab/Relative_Abundance_Graphs.nb.html)
