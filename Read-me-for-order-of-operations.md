@@ -10,7 +10,8 @@ Welcome to the dry lab procedures page! I'm doing my best to make things logical
 1. So you just got some data? [[Getting data off Genome Quebec]]
 1. You think your computer has the beans to do what needs to be done? Time to get on unbc's high performance computer
    - [[The High Profile Computer at UNBC]]
-   - [[DADA2]]
+   - Then use DADA2 to process your raw data... 
+   -[[DADA2]]
 
 # Processed data and Data analysis
 Sweet you completed DADA2 and all it entails! Time for data analysis.
@@ -27,6 +28,7 @@ Sweet you completed DADA2 and all it entails! Time for data analysis.
 
 1. Now you can make a relative abundance graph for real with all the bells and whistles you like!
    - [[Relative Abundance Graphs]]
+   - (Its the same tutorial as earlier)
 
 1. With your data cleaned its time for some analysis
    - [[Alpha Diversity measurements and tests]]
