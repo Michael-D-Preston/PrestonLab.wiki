@@ -50,6 +50,9 @@ And when you're ready you can use the true script with the correct code when run
 
 # References 
 For this section please reference:
+Shortread
+
 Morgan M, Anders S, Lawrence M, Aboyoun P, Pagès H, Gentleman R (2009). “ShortRead: a Bioconductor package for input, quality assessment and exploration of high-throughput sequence data.” Bioinformatics, 25, 2607-2608. [doi:10.1093/bioinformatics/btp450](https://doi.org/10.1093/bioinformatics/btp450), http://dx.doi.org10.1093/bioinformatics/btp450
 
+BioStrings
 
