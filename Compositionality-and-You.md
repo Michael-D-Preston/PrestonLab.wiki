@@ -37,3 +37,16 @@ Just for fun there is no standardization on best practices for microbiome data!!
 
 ## Another quick side point
 Want to skirt around some of these problems with compositionality and whatnot? Well you can turn your relative abundance data into absolute abundances with other data!! For my project I will be using count data (where I physically count the amount of microbes present) and combine it with metabarcoding data so I can compare absolute abundances of bacteria and archaea! 
+
+# The center log transformation and more!
+
+Alot of this will be based on [A review of normalization and differential abundance methods for microbiome counts data](https://wires.onlinelibrary.wiley.com/doi/10.1002/wics.1586) so maybe give it a look through! There are a variety of normalization methods used through microbiome statistical analysis history and alot of them are still supported by common microbiome analysis packages so its important to have a brief understanding of the different options and why the center log transformation is the best. 
+
+## The center log transformation
+The center log transformation (clr) is used within a compositional data analysis (CoDA) approach. This method determines the geometric average of the amount of reads per taxa. Therefore comparisons are relative to this per sample average. Note: Since the logarithmic root is used within this analysis zeros in the dataset pose problems. Therefore, it is common to apply the clr on a dataset where each taxa has an abundance of abundance+1 to remove all zeros. All in all clr addresses compositionality which allows for the [validity of standard multivariate analysis techniques](https://cdnsciencepub.com/doi/10.1139/cjm-2015-0821). 
+
+## Rarefying
+"Rarefying is a popular but widely criticized [technique"](https://wires.onlinelibrary.wiley.com/doi/10.1002/wics.1586). Need I say more? Rarefying works by randomly discarding reads until all samples have the same amount of reads. Rarefying is just bad, never discard your data! It has the potential to reduce statistical power and it doesn't address the problems with compositionality either!
+
+## Scaling
+The simplest way to address differences in read # over samples is apply total sum scaling (TSS) which is simply determining the relative abundances of the samples (much like we did earlier in our barcodes). A few highly abundant taxa systematically selected for from earlier choices (i.e. primer) can have a strong influence on TSS normalized data, nor does TSS address for compositionality. 
