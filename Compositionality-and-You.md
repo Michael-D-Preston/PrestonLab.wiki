@@ -1,13 +1,36 @@
 # Introduction
 Hi, the statistical analysis of DNA, bioinformatics, is hard. This page is meant to be an introduction to the main overarching problems that cloud the analysis so that the specific problems with each type can be described without rehashing the same thing over and over again. 
 
-# Next gen sequencing
-Next generation sequencing (NGS) is great! It allows for massively parallel DNA sequencing; this means you can sequence many many different DNA sequences at the same time. These sequences can be of a specific section of DNA, or barcode, based on primers (Referred to as metabarcoding), or the sequences can be based on any random DNA floating around in the sample (Referred to as whole genome sequencing (WGS)). Metabarcoding is considerably cheaper (~42 dollars per sample) than WGS (~200 dollars per sample), and thus metabarcoding is commonly used despite the fact WGS can be used to generate very similar data to metabarcoding. Both these techniques are considered "short read". This means when we use these methods to sequence samples individual sequences tend to be 150-200 base pairs (bp's) in length, this means when the forward or reverse reads are combined we can get a read around 400 bps in length. The alternative to this is "long read" sequencing which can generate sequence lengths which are thousand+ bps long. Currently long read sequencing ahs a considerably higher error rate than short read sequencing 1-5% compared to 0.24-0.06% [per base](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10410870/#:~:text=One%20limitation%20of%20this%20technology,%25%20per%20base%20%5B4%5D.)
+# Read me
+I'm going to present a high level overview of this sorta stuff, the highlights! But there are many people have gone much more indepth into the matter. Here are a few papers that I've found really good references and worth the read if you have a minute:
 
-Irregardless, We are working with metabarcoding data which has its own set of challenges. 
+[A primer and discussion on DNA-based microbiome data and related bioinformatics analyses](https://osf.io/preprints/osf/3dybg)
+[Identifying biases and their potential solutions in human microbiome studies](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0)
+
+
+# Next gen sequencing
+Next generation sequencing (NGS) is great! It allows for massively parallel DNA sequencing; this means you can sequence many many different DNA sequences at the same time. These sequences can be of a specific section of DNA, or barcode, based on primers (Referred to as metabarcoding or the marker gene approach), or the sequences can be based on any random DNA floating around in the sample (Referred to as whole genome sequencing (WGS)). Metabarcoding is considerably cheaper (~42 dollars per sample) than WGS (~200 dollars per sample), and thus metabarcoding is commonly used despite the fact WGS can be used to generate very similar data to metabarcoding. Both these techniques are considered "short read". This means when we use these methods to sequence samples individual sequences tend to be 150-200 base pairs (bp's) in length, this means when the forward or reverse reads are combined we can get a read around 400 bps in length. The alternative to this is "long read" sequencing which can generate sequence lengths which are thousand+ bps long. Currently long read sequencing has a considerably higher error rate than short read sequencing 1-5% compared to 0.24-0.06% [per base](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10410870/#:~:text=One%20limitation%20of%20this%20technology,%25%20per%20base%20%5B4%5D.) which makes its justification hard when single base differences are used to determine different sequence identities. Irregardless, We are working with metabarcoding data which has its own set of challenges. 
 
 # Primers and parables 
 When we preform metabarcoding we've chosen specific primers to target specific regions of the genome. These regions are typically variable regions and the variable regions that are important are different depending on different species (fungal versus bacterial species) and taxonomic depth (did these species diverge thousands of years ago, ten years, or millions of years ago).
 
-## Bacterial primers
-Bacteria
+## Bacterial and archaeal primers
+Bacterial and archaeal species have variable regions in the 16S ribosome section of the genome. There are 9 variable regions in this barcoding region (referred to as V1-V9). This region is about 1.5 kbp long and therefore short read sequencing cannot "pick up" the entire region. This means that typically one or two of the variable regions must be picked for specific metabarcoding applications. Unfortunately, these variable regions are not equally variable across all species so by choosing your primers you are creating systematic bias within which species you sequence. The primers you choose also influence which species are amplified due to GC content, amount of mismatches and [so on](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6618113/). Choosing which primer set you use is an instrumentally important decision that affects the conclusions you come to, and which papers you can compare your results to (i.e. you should only compare your results directly with other experiments that use the same primers as you do). 
+
+## Fungal primers
+Fungal primers are a bit different than bacterial primers, there are two regions commonly used: Inter-transcribed spacer 1 (ITS1) and ITS2. Like bacterial and fungal primers the choice of which region to use will fundamentally change which species you detect. 
+
+## How to decide on a primer set?
+Reiterating, the choice of primers you choose is terribly important in the validity and comparability of your study. So where do you start? If you are working with fungal primers I quite enjoyed [this paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0040863). If you are working with bacterial species perhaps [this paper](https://pubmed.ncbi.nlm.nih.gov/26271760/), and for archaeal species [this one](https://pubmed.ncbi.nlm.nih.gov/30058291/). 
+
+### A quick side point
+Some people have started to combine long and short read technologies to get around the problems with purely short read sequencing. The applications of this are beyond the scope of this work but feel free to [check it out!](https://www.nature.com/articles/s41598-020-61158-0)
+ 
+# systematic problems in NGS data
+The second major problem is that the amount of reads metabarcoding generates is rather arbitrary and are more based on the machine and sequencing conditions than anything; further, this data does not fit specific statistical distributions in [all contexts](https://osf.io/preprints/osf/3dybg). Overall, this means the common statistical tests that are used in most other data analyzes are invalid with microbiome datasets, and a compositional data approach is necessary.
+
+# Compositionality
+Briefly, compositionality refers to data that is confined to an arbitrary constant sum. This is exactly what NGS datasets, which have an arbitrary amount of reads, fall under! This means that the characteristics of any one feature is dependent on the values of other features; therefore, when comparing samples you can only compare the relative abundance of characteristics (i.e. taxa) to each other as a comparison of sums would be comparing two arbitrary values! 
+
+# So what's to be done?
+Just for fun there is no standardization on best practices for microbiome data!!! whoooo!!!! The first thing is to do is use a compositional approach to analyzing your data, this means applying a center log transformation or associated transformation to your data before analyzing it with statistical tests that care about compositionality. How this is applied will be individually discussed within each statistical methodology. 
