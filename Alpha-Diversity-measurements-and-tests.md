@@ -31,7 +31,7 @@ THIS AINT YOUR GRANNYS STATISTICAL ANALYSIS
 
 Alpha diversity is a method used to aggregate ecological richness (# of taxonomic groups) and evenness (relative abundance of taxonomic groups) to describe an environment. Unfortunately, alpha diversity measurements are complex from the choice of which alpha diversity metrics to use (Shannon versus Inverse Simpsons ect) to once again... the problems with compositionality. 
 
-Specifically, "the library sizes (i.e. number of reads) can dominate the biology in determining the result of the diversity [analysis"](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02407/full). Aswell, common diversity metrics (such as shannon's) assumes the diversity metric is calculated using the entire population, which, for microbiome data where rare species are so often lost, is simply not true. 
+Specifically, "the library sizes (i.e. number of reads) can dominate the biology in determining the result of the diversity [analysis"](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02407/full). Aswell, common diversity metrics (such as shannon's) assumes the diversity metric is calculated using the entire population, which, for microbiome data where rare species are so often lost, is simply not true. All in all alpha diversity metrics tend to underestimate the quote unquote "true" alpha diversity
 
 # DivNet
 Personally I've found the package DivNet as the best package to address at least some of these issues, and, with 52 citations on web of science since its release in 2020 in papers from Nature to Frontiers in Microbiology, I'm not the only one. 
@@ -43,15 +43,18 @@ Amy Willis is the lead for this kind of research and thus you should probably gi
 Eitherway, why is DivNet good? 
 1) it addresses for compositionality
 2) it uses covariate information
+3) addresses for sampling depth
+4) more sensitive to very rare species (singleton count level) compared to other packages
 Why is DivNet Bad?
 1) it poorly estimates diversity when datasets are based on [LV-models](https://en.wikipedia.org/wiki/Competitive_Lotka%E2%80%93Volterra_equations)
 2) Has a higher standard error compared to other models (of significantly different design)
+3) more sensitive to very rare species (singleton count level) compared to other packages (yeah I can justify it eitherway)
 
 # Covariate information 
 
+By adding covariate information to the samples, we can determine the amount of rare taxa that are lost through measurement error and including them in the diversity metric. For example if we have two soil samples and a water sample, in theory the two soil samples will have the same diversity because they come from the same location/population. But because of the subsampling and the random chance associated with next gen sequencing the two soil samples will inevitably end up with slightly different species (particularly when looking at rare taxa). BUT since we know they are subsections from the same population, we can assume that all the rare taxa present in soil sample 1 are also present in soil sample 2 and vise versa. Therefore DivNet uses this covariate information (i.e. soil versus water samples) to leverage all the observed reads across samples to determine the species richness of a specific type of sample. This means using this method all the soil samples will have the same diversity compared to water samples at the benefit of greater accuracy. (you can of course add more covariate information this soil sample is from plot A and this one is from plot B ect).
 
-
-
-
+# Final note
+All in all DivNet seems to be a good, widely used, well documented, balance between new tech that addresses serious concerns (i.e. compositionality) and its own share of issues that are seen within other program's. 
 
 # Link
