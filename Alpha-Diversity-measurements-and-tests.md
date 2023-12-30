@@ -62,23 +62,36 @@ All in all DivNet seems to be a good, widely used, well documented, balance betw
 # citations
 
 DivNet:
+
 Willis A, Martin B (2023). _DivNet: Diversity Estimation in Networked Ecological Communities_. R package version 0.4.0.
+
 phyloseq:
+
 phyloseq: An R package for reproducible interactive analysis and graphics of microbiome census data. Paul J. McMurdie and Susan
   Holmes (2013) PLoS ONE 8(4):e61217.
+
 breakaway:
+
 Willis A, Martin B, Trinh P, Teichman S, Clausen D, Barger K, Bunge J (2022). _breakaway: Species Richness Estimation and Modeling_.
   R package version 4.8.4, <https://CRAN.R-project.org/package=breakaway>.
+
 speedyseq:
+
 McLaren M (2023). _speedyseq: Faster implementations of phyloseq functions_. R package version 0.5.3.9018,
   https://github.com/mikemc/speedyseq, <https://mikemc.github.io/speedyseq>.
 
+
 magrittr:
+
 Bache S, Wickham H (2022). _magrittr: A Forward-Pipe Operator for R_. R package version 2.0.3,
   <https://CRAN.R-project.org/package=magrittr>.
+
 tibble:
+
 Müller K, Wickham H (2023). _tibble: Simple Data Frames_. R package version 3.2.1, <https://CRAN.R-project.org/package=tibble>.
+
 tidyverse:
+
 Wickham H, Averick M, Bryan J, Chang W, McGowan LD, François R, Grolemund G, Hayes A, Henry L, Hester J, Kuhn M, Pedersen TL, Miller
   E, Bache SM, Müller K, Ooms J, Robinson D, Seidel DP, Spinu V, Takahashi K, Vaughan D, Wilke C, Woo K, Yutani H (2019). “Welcome to
   the tidyverse.” _Journal of Open Source Software_, *4*(43), 1686. doi:10.21105/joss.01686 <https://doi.org/10.21105/joss.01686>.
