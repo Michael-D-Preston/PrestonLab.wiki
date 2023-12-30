@@ -42,14 +42,15 @@ Congrats! Getting here means you have successfully gone through DADA2, now it's 
 Once you assign taxonomy you'll have to save your data and parse it into a phyloseq object, after than you can start data analyzing to your hearts content!!
 
 # The ...code 
-First you should start off with a test run on just a single sample on your home computer. This'll get you used to the code and I explain whats going on. This is an ITS workflow:
+First you should start off with a test run on just a single sample on your home computer. This'll get you used to the code and I explain whats going on. This is an ITS workflow: 
 
-And when you're ready you can use the true script with the correct code when running on the UNBC HPC for ITS sequences: [[Big DADA2 DATA]]
+And when you're ready you can use the true script with the correct code when running on the UNBC HPC for ITS sequences: [[Big ITS DADA2 DATA]]
 
 18S sequences are a bit different, here are the test and real code chunks:
 
 # References 
 For this section please reference:
+
 Shortread
 
 M. Morgan, S. Anders, M. Lawrence, P. Aboyoun, H. Pag\`es, and R. Gentleman (2009): "ShortRead: a Bioconductor package for input,
@@ -74,3 +75,8 @@ phyloseq: An R package for reproducible interactive analysis and graphics of mic
 Cutadapt:
 
 Martin, M. (2011). Cutadapt removes adapter sequences from high-throughput sequencing reads. EMBnet.journal, 17(1), pp. 10-12. doi:https://doi.org/10.14806/ej.17.1.200
+
+If you are working with ITS data please cite the database you use. In the tutorial I use UNITE
+
+UNITE Database
+Abarenkov, Kessy; Zirk, Allan; Piirmann, Timo; Pöhönen, Raivo; Ivanov, Filipp; Nilsson, R. Henrik; Kõljalg, Urmas (2023): Full UNITE+INSD dataset for Fungi. Version 18.07.2023. UNITE Community. https://doi.org/10.15156/BIO/2938065
