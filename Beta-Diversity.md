@@ -18,10 +18,12 @@ OR read on...
 # RPCA citations
 
 Phyloseq:
+
 phyloseq: An R package for reproducible interactive analysis and graphics of microbiome census data. Paul J. McMurdie and Susan
   Holmes (2013) PLoS ONE 8(4):e61217
 
-MicrobiotaProcess
+MicrobiotaProcess:
+
 Shuangbin Xu, Li Zhan, Wenli Tang, Qianwen Wang, Zehan Dai, Lang Zhou, Tingze Feng, Meijun Chen, Tianzhi Wu, Erqiang Hu, Guangchuang
   Yu. MicrobiotaProcess: A comprehensive R package for deep mining microbiome. The Innovation. 2023, 4(2):100388. doi:
   10.1016/j.xinn.2023.100388
