@@ -53,3 +53,6 @@ The center log transformation (clr) is used within a compositional data analysis
 
 ## Scaling
 The simplest way to address differences in read # over samples is apply total sum scaling (TSS) which is simply determining the relative abundances of the samples (much like we did earlier in our barcodes). A few highly abundant taxa systematically selected for from earlier choices (i.e. primer) can have a strong influence on TSS normalized data, nor does TSS address for compositionality. 
+
+# Other problems to be aware of
+Compositionality is the big name in NGS problems, but we also have to be considerate that the data is sparse. This means there are alot of zeros within our taxa tables. This sparseness will impact the choice of differential abundance, orientation methods and other statistical tests used. 
