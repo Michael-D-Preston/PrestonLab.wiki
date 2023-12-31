@@ -1,6 +1,5 @@
 By Angus Ball
 
-# Introduction
 *vinyl scratch sound*
 
 YOURE NOW LISTENING TO
