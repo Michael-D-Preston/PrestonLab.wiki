@@ -17,6 +17,15 @@ OR read on...
 
 # RPCA citations
 
+Phyloseq:
+phyloseq: An R package for reproducible interactive analysis and graphics of microbiome census data. Paul J. McMurdie and Susan
+  Holmes (2013) PLoS ONE 8(4):e61217
+
+MicrobiotaProcess
+Shuangbin Xu, Li Zhan, Wenli Tang, Qianwen Wang, Zehan Dai, Lang Zhou, Tingze Feng, Meijun Chen, Tianzhi Wu, Erqiang Hu, Guangchuang
+  Yu. MicrobiotaProcess: A comprehensive R package for deep mining microbiome. The Innovation. 2023, 4(2):100388. doi:
+  10.1016/j.xinn.2023.100388
+
 # phylo-RPCA
 Time for things to get complicated!!! Oh yeah! Something I've neglected to mention so far is that when comparing these samples against each other, each taxa is just a floating object with no relation to any other taxa. So for example you have three samples, one sample is 5 different breeds of dog, one sample 5 more different breeds of dogs, and the last sample is 5 different breeds of cats. Since none of these samples contain any specific species overlap a regular RPCA will partition them at equally far away from each other. BUT we know that different breeds of dogs are all still dogs so two of those samples should actually be rather close on our RPCA. This is where phylo-RPCA comes in. It takes the phylogenetic information from our taxa tables, and the comparative abundances of a normal RPCA and uses this to construct a complete phylo-RPCA with all the available metadata. Please read or skim [Compositionally Aware Phylogenetic Beta-Diversity Measures Better Resolve Microbiomes Associated with Phenotype](https://journals.asm.org/doi/epub/10.1128/msystems.00050-22) before trying the next tutorial. NOTE: depending on your samples/size of dataset your regular computer might not have the juices to do this and you'll have to use the HPC
 
