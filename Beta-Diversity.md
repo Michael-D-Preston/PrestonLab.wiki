@@ -6,7 +6,8 @@ Compared to alpha diversity, beta diversity is considerably more simple. Beta di
 The minutia of this is a bit hairy but put simply, PCA is a form of PCoA BUT PCA specifically uses Euclidean distances. PCoA/PCA differ from NMDS because PCoA/PCA use the raw dissimilarity values (calculated from the specific matrix used) whereas NMDS converts those dissimilatory values into ranks which are then compared against each other. (This is a grotesque oversimplification).
 
 # Distances
-Briefly, the Aitchison's distance is a pure Euclidian distance that has been calculated for data that has been clr transformed; therefore, the Aitchison's distance used with PCA (since we are using a Euclidian distance) fully addresses the compositionality of the sample. As quick comparisons bray-Curtis uses abundance data (very obviously wrong with compositional datasets), and Jaccard uses presence/absence data (poor choice for our sparse dataset)
+Briefly, the Aitchison's distance is a pure Euclidian distance that has been calculated for data that has been clr transformed; therefore, the Aitchison's distance used with PCA (since we are using a Euclidian distance) fully addresses the compositionality of the sample. Aswell, the aitchisons distance does not decrease if additional taxa are observed, meaning there is [higher reproducibility across studies/primer sets](https://repository.library.noaa.gov/view/noaa/20157).
+As quick comparisons bray-Curtis uses abundance data (very obviously wrong with compositional datasets), and Jaccard uses presence/absence data (poor choice for our sparse dataset)
 
 # A quick note on Sparsity
 With microbiome data, PCA plots tend to be a bit more stable than PCoA plots, especially with subsetted data (i.e. presence/absence of rare species doesn't change the results i.e. this method is also protected from the sparsity of our data).  
