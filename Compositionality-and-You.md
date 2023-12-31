@@ -5,7 +5,9 @@ Hi, the statistical analysis of DNA, bioinformatics, is hard. This page is meant
 I'm going to present a high level overview of this sorta stuff, the highlights! But there are many people have gone much more indepth into the matter. Here are a few papers that I've found really good references and worth the read if you have a minute:
 
 [Microbiome Datasets Are Compositional: And This Is Not Optional](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5695134/pdf/fmicb-08-02224.pdf)
+
 [A primer and discussion on DNA-based microbiome data and related bioinformatics analyses](https://osf.io/preprints/osf/3dybg)
+
 [Identifying biases and their potential solutions in human microbiome studies](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0)
 
 
