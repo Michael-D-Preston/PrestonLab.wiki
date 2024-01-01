@@ -36,8 +36,11 @@ Time for things to get complicated!!! Oh yeah! Something I've neglected to menti
 
 # phylo-RPCA link
 Out of the frying pan eh? Time to introduce Qiime2
+
 [[Qiime2]]
+
 After you have Qiime2 up and running then you can work on the phylo-RPCA 
+
 [[phylo-RPCA in Qiime2]]
 
 
