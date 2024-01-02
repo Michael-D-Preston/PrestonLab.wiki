@@ -1,0 +1,4 @@
+# Introduction
+Oh it'd be so nice to just be able to do everything in R and phyloseq but alas no, we can't have nice things and sometimes we have to do work in Qiime2. Despite my despondence, Qiime2 is actually a well supported and commonly used program. In short Qiime2 is R ONLY for microbiome data sets, and for the most part Qiime2 and R are functionally identical (for example you could run all of DADA2 in Qiime2 instead of R if you'd prefer); however, since people writing packages on more specific programs have to choose which language to write their program in sometimes you have to use one over the other. This page aims to be an introduction for how to install Qiime2, and import your data from R into Qiime2. Because I'm gifted with the power of foresight, we'll be running Qiime2 through the HPC as the programs I'll want to run are going to be pretty beefy.
+
+ 
