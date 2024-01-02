@@ -32,8 +32,66 @@ uname -a
 > linux blah blah blah x86_64 blah blah blah
 
 - therefore I need the x86 64-bit version of linux (which is just called 64 bit because thats the norm) if you have special ARM, aarch64 or s390 processors then you care about the different programs
+- Fun fact miniconda3 is built for python3, if you have python2 then you need to use miniconda2
+
+```
+p3 --version
+```
+> -Bash: p3 command not found
+```
+python --version
+```
+> Python 2.7.18
+
+I have python 2 installed by not p3 (python3)
+
+
 - Then download miniconda using wget
    - make sure this is the right version of miniconda for you
 ```
+mkdir miniconda2 &&
+cd miniconda2 &&
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh &&
+bash Miniconda2-latest-Linux-x86_64.sh &&
+rm -rf ~/miniconda3/miniconda.sh 
+```
+- click through the prompts as you wish
+- note: whats the deal with the &&? thats a logical prompt in bash meaning perform the next command if the last one was successful. This is just there so you can copy and paste easily while not exploding if i spelt something ect
 
- 
+Now we have mini conda installed, time to initialize it
+```
+~/miniconda2/bin/conda init bash &&
+~/miniconda2/bin/conda init zsh
+```
+if that doesn't do things try
+```
+cd ~/miniconda2/bin &&
+conda init bash &&
+cd ~/miniconda2/bin &&
+conda init zsh
+```
+now you have to fully exit out of your terminal and restart it (because you edited the .bashrc file in the initialization (this is like changing how you turn on a computer thus the restart))
+
+lets check if it worked!
+```
+conda --version
+```
+if this didnt work type
+```
+bash &&
+conda --version
+```
+> conda 4.8.3
+
+now we can get started!!!
+
+```
+conda install wget
+```
+click through the prompts
+```
+wget https://data.qiime2.org/distro/amplicon/qiime2-amplicon-2023.9-py38-linux-conda.yml &&
+conda env create -n qiime2-amplicon-2023.9 --file qiime2-amplicon-2023.9-py38-linux-conda.yml &&
+rm qiime2-amplicon-2023.9-py38-linux-conda.yml
+```
+
