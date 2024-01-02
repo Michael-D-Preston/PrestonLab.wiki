@@ -103,3 +103,54 @@ rm qiime2-amplicon-2023.9-py38-linux-conda.yml
 ```
 - make sure this is the newest version of qiime2!!!
 - also we are using the amplicon version because we are working with barcoding data (the other options are shotgun (for metagenomics) and tiny (for developing packages)
+
+- enter qiime through conda
+```
+conda activate qiime2-amplicon-2023.9
+```
+
+- test to see if it worked 
+
+```
+qiime --help
+```
+> so much help info
+
+So Hey you made it into qiime2 congrats! Now you can do all your qiime2 needs if only you had some data...
+
+# Importing Data
+Since we did our data analysis in R we have a phyloseq object with our data, unfortunately qiime doesnt support this kind of object so we need a .BIOM file. To start export your phyloseq object using this tutorial:
+
+[Exporting your phyloseq object to BIOM format]()
+
+This next step will depend on how you are running qiime, if you are using the HPC use the previously described ways to move data into the HPC: [[The High Profile Computer at UNBC]]
+
+But since Im using a home telnet connection (fun fact the HPC uses ssh) I must go to windows cmd prompt.
+
+```
+ftp servername
+```
+
+then fill in your username and password
+
+and you should be able to see your files!
+
+To add a file
+
+go to the file location
+
+```
+lcd "C:\user\ect\ect\ect" 
+```
+
+Then add your file
+
+```
+put filename.biom
+```
+
+To take a file off 
+```
+get filename.txt
+```
+Eitherway your ready to go! see you in the specific Qiime2 tutorials
