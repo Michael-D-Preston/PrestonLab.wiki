@@ -1,4 +1,39 @@
 # Introduction
-Oh it'd be so nice to just be able to do everything in R and phyloseq but alas no, we can't have nice things and sometimes we have to do work in Qiime2. Despite my despondence, Qiime2 is actually a well supported and commonly used program. In short Qiime2 is R ONLY for microbiome data sets, and for the most part Qiime2 and R are functionally identical (for example you could run all of DADA2 in Qiime2 instead of R if you'd prefer); however, since people writing packages on more specific programs have to choose which language to write their program in sometimes you have to use one over the other. This page aims to be an introduction for how to install Qiime2, and import your data from R into Qiime2. Because I'm gifted with the power of foresight, we'll be running Qiime2 through the HPC as the programs I'll want to run are going to be pretty beefy.
+Oh it'd be so nice to just be able to do everything in R and phyloseq but alas no, we can't have nice things and sometimes we have to do work in Qiime2. Despite my despondence, Qiime2 is actually a well supported and commonly used program. In short Qiime2 is R ONLY for microbiome data sets, and for the most part Qiime2 and R are functionally identical (for example you could run all of DADA2 in Qiime2 instead of R if you'd prefer); however, since people writing packages on more specific programs have to choose which language to write their program in sometimes you have to use one over the other. This page aims to be an introduction for how to install Qiime2, and import your data from R into Qiime2. 
+
+# quick reference to how I'll format this document
+- This is the step
+
+```
+This is the code you'll run, note the copy button --->
+```
+
+> This is the output
+
+- Step 2
+	- These are bonus facts that I want to say, 
+	- or sub steps
+
+# Installation
+The first thing to know about Qiime2 is that is a linux program and thus you'll either need a computer running linux (like the HPC) or you'll have to create a [linux subsystem on your windows computer](https://learn.microsoft.com/en-us/windows/wsl/install). But that sounds scary and complicated so I'm just going to be using a linux computer I have access to because my parents are cool. 
+
+Eitherway, go to the [Qiime2 install docs](https://docs.qiime2.org/2023.9/install/native/) (This also has information on installing on different systems), and lets do a native conda installation. 
+
+# Conda
+What is conda? conda is a method of downloading packages off the web, BUT it's specialty case is running different versions of the same program is special conda environments. This is useful because certain programs need other programs at specific versions to run, or you might want to use a consistent version across your data analysis. Conda is very explicit about what version you are running and allows you to run complicated arrays of programs at different versions. (Miniconda is just a smaller version 400 mb versus 3 gb)
+
+Eitherway we need to download it so go to [this conda download page](https://docs.conda.io/projects/miniconda/en/latest/) but oh my so many different versions!
+
+ - in your linux box type 
+```
+uname -a
+```
+
+> linux blah blah blah x86_64 blah blah blah
+
+- therefore I need the x86 64-bit version of linux (which is just called 64 bit because thats the norm) if you have special ARM, aarch64 or s390 processors then you care about the different programs
+- Then download miniconda using wget
+   - make sure this is the right version of miniconda for you
+```
 
  
