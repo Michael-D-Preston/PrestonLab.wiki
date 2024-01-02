@@ -20,7 +20,7 @@ The first thing to know about Qiime2 is that is a linux program and thus you'll 
 Eitherway, go to the [Qiime2 install docs](https://docs.qiime2.org/2023.9/install/native/) (This also has information on installing on different systems), and lets do a native conda installation. 
 
 # Conda
-What is conda? conda is a method of downloading packages off the web, BUT it's specialty case is running different versions of the same program is special conda environments. This is useful because certain programs need other programs at specific versions to run, or you might want to use a consistent version across your data analysis. Conda is very explicit about what version you are running and allows you to run complicated arrays of programs at different versions. (Miniconda is just a smaller version 400 mb versus 3 gb)
+What is conda? conda is a method of downloading packages off the web, BUT it's specialty case is running different versions of the same program is special conda environments. This is useful because certain programs need other programs at specific versions to run, or you might want to use a consistent version across your data analysis. Conda is very explicit about what version you are running and allows you to run complicated arrays of programs at different versions. 
 
 Eitherway we need to download it so go to [this conda download page](https://docs.conda.io/projects/miniconda/en/latest/) but oh my so many different versions!
 
@@ -32,42 +32,42 @@ uname -a
 > linux blah blah blah x86_64 blah blah blah
 
 - therefore I need the x86 64-bit version of linux (which is just called 64 bit because thats the norm) if you have special ARM, aarch64 or s390 processors then you care about the different programs
-- Fun fact miniconda3 is built for python3, if you have python2 then you need to use miniconda2
+- Fun fact conda3 is built for python3, if you have python2 then you need to use miniconda2
 
 ```
-p3 --version
+python3 --version
 ```
-> -Bash: p3 command not found
+> -Bash: python version 3.9
 ```
 python --version
 ```
 > Python 2.7.18
 
-I have python 2 installed by not p3 (python3)
+I have python 3 and 2 installed installed so use python3
 
 
 - Then download miniconda using wget
    - make sure this is the right version of miniconda for you
 ```
-mkdir miniconda2 &&
-cd miniconda2 &&
-wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh &&
-bash Miniconda2-latest-Linux-x86_64.sh &&
-rm -rf ~/miniconda3/miniconda.sh 
+mkdir anaconda &&
+cd anaconda &&
+wget https://repo.anaconda.com/archive/Anaconda3-2023.09-0-Linux-x86_64.sh &&
+bash Anaconda3-2023.09-0-Linux-x86_64.sh &&
+rm -rf ~/anaconda/Anaconda3-2023.09-0-Linux-x86_64.sh 
 ```
 - click through the prompts as you wish
 - note: whats the deal with the &&? thats a logical prompt in bash meaning perform the next command if the last one was successful. This is just there so you can copy and paste easily while not exploding if i spelt something ect
 
 Now we have mini conda installed, time to initialize it
 ```
-~/miniconda2/bin/conda init bash &&
-~/miniconda2/bin/conda init zsh
+~/anaconda/bin/conda init bash &&
+~/anaconda/bin/conda init zsh
 ```
 if that doesn't do things try
 ```
-cd ~/miniconda2/bin &&
+cd ~/anaconda/bin &&
 conda init bash &&
-cd ~/miniconda2/bin &&
+cd ~/anaconda/bin &&
 conda init zsh
 ```
 now you have to fully exit out of your terminal and restart it (because you edited the .bashrc file in the initialization (this is like changing how you turn on a computer thus the restart))
@@ -81,7 +81,7 @@ if this didnt work type
 bash &&
 conda --version
 ```
-> conda 4.8.3
+> conda 23.7.4
 
 now we can get started!!!
 
@@ -89,9 +89,17 @@ now we can get started!!!
 conda install wget
 ```
 click through the prompts
+
+
+Then we can install conda, but this is chunky and will take awhile, tell conda to use multiple core if you need (I have ten : -P)
+```
+conda config --set default_threads 10
+```
+
 ```
 wget https://data.qiime2.org/distro/amplicon/qiime2-amplicon-2023.9-py38-linux-conda.yml &&
 conda env create -n qiime2-amplicon-2023.9 --file qiime2-amplicon-2023.9-py38-linux-conda.yml &&
 rm qiime2-amplicon-2023.9-py38-linux-conda.yml
 ```
-
+- make sure this is the newest version of qiime2!!!
+- also we are using the amplicon version because we are working with barcoding data (the other options are shotgun (for metagenomics) and tiny (for developing packages)
