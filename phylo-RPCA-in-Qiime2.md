@@ -30,5 +30,7 @@ pip install gemelli
 qiime tools import --input-path ps.biom --type 'FeatureTable[Frequency]' --input-format BIOMV100Format --output-path ps.qza
 ```
 
+Go read my hamfisted attempt to make qiime2 compatible phyloseq objects and move this object into whatever linux box you're using:
 
-write.dataset.biom(ps = physeq_Key_WoutFUNG, filePATH = "C:\\Users\\angus\\OneDrive\\Documents\\Story\\Honours\\Rpackages\\", filePREFIX = "physeq_Key_WoutFUNG.txt", writeFASTA=TRUE, rename = TRUE)
+
+
