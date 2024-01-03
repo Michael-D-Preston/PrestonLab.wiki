@@ -26,11 +26,15 @@ pip install gemelli
 
 - NOTE: Pip is a phython command, you should have pip access already but if not go download python
 - Then lets load up our data
+
+Go read my hamfisted attempt to make qiime2 compatible phyloseq objects and move this object into whatever linux box you're using:
+
+Then activate Qiime2 and run this import command, it should generate a .qza file
+
 ```
 qiime tools import --input-path ps.biom --type 'FeatureTable[Frequency]' --input-format BIOMV100Format --output-path ps.qza
 ```
 
-Go read my hamfisted attempt to make qiime2 compatible phyloseq objects and move this object into whatever linux box you're using:
 
 
 
