@@ -36,3 +36,4 @@ Sweet you completed DADA2 and all it entails! Time for data analysis.
    - Then you can start doing some analysis
    - [[Alpha Diversity measurements and tests]]
    - [[Beta Diversity]]
+   - [[Differential abundance]]
