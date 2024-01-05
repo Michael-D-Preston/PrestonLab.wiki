@@ -1,4 +1,5 @@
 # Introduction
+After you get your data from genome Quebec we first need to process it to take out all the junk sequences and put it into a useable format. This is were the program DADA2 comes in. It does all this for you (yay).
 So ready to start the DADA2 pipeline? Well I'll present our labs process; however, no one can tell you how to something better than the people who made the product. I'll be going through everything in detail; however, the writers of this packages also have tutorials on the [DADA2 page](https://benjjneb.github.io/dada2/index.html)(the intro tutorial, ITS specific tutorial, BIG data, pooling samples, ect).
 
 # Overview of process
