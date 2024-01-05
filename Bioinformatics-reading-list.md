@@ -6,7 +6,6 @@ Welcome to the reading list! these papers are gonna be very dense and wide rangi
 Eitherway...
 
 # Some introductory review papers
-Here are a few papers that I've found really good references and worth the read if you have a minute:
 
 [A primer and discussion on DNA-based microbiome data and related bioinformatics analyses](https://osf.io/preprints/osf/3dybg)
 
@@ -42,7 +41,7 @@ Here are a few papers that I've found really good references and worth the read 
 
 [A Novel Sparse Compositional Technique Reveals Microbial Perturbations](https://journals.asm.org/doi/10.1128/msystems.00016-19)
 
-# alpha diversity
+# Alpha diversity
 
 [Rarefaction, Alpha Diversity, and Statistics](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02407/full)
 
