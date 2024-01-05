@@ -1,0 +1,52 @@
+By Angus Ball
+
+# Introduction
+Welcome to the reading list! these papers are gonna be very dense and wide ranging. I'm not anticipating you'll want to read cover to cover so some tips. With the more review papers just read the sections of metabarcoding or amplicon sequencing. Metagenomics is not something you should be worrying within this analysis. Second with some of the heavier stat packages papers I'll be real, I didn't read exactly the code of how these programs work. I'd pay attention to the general statistical techniques used (i.e. matrix completion, linear models ect). BUT you should defiantly understand how these different packages are judged (e.g. sensitivity versus specificity, or type 1/2 errors ect). As long as you feel comfortable with your understanding of what you're using :-). 
+
+Eitherway...
+
+# Some introductory review papers
+Here are a few papers that I've found really good references and worth the read if you have a minute:
+
+[A primer and discussion on DNA-based microbiome data and related bioinformatics analyses](https://osf.io/preprints/osf/3dybg)
+
+[Identifying biases and their potential solutions in human microbiome studies](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0)
+
+[DNA Metabarcoding for the Characterization of Terrestrial Microbiota—Pitfalls and Solutions](https://www.mdpi.com/2076-2607/9/2/361)
+
+# Transformations and data structure
+
+[Microbiome Datasets Are Compositional: And This Is Not Optional](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5695134/pdf/fmicb-08-02224.pdf)
+
+[Compositional analysis: a valid approach to analyze microbiome high-throughput sequencing data](https://cdnsciencepub.com/doi/10.1139/cjm-2015-0821)
+
+[A review of normalization and differential abundance methods for microbiome counts data](https://wires.onlinelibrary.wiley.com/doi/10.1002/wics.1586)
+
+[Naught all zeros in sequence count data are the same](https://www.biorxiv.org/content/10.1101/477794v2)
+
+# Differential abundance
+
+[Microbiome differential abundance methods produce different results across 38 datasets](https://www.nature.com/articles/s41467-022-28034-z)
+
+[The accuracy of absolute differential abundance analysis from relative count data](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010284)
+
+[ALDEx2: Unifying the analysis of high-throughput sequencing datasets: characterizing RNA-seq, 16S rRNA gene sequencing and selective growth experiments by compositional data analysis](https://microbiomejournal.biomedcentral.com/articles/10.1186/2049-2618-2-15)
+
+[ANCOM-BC: Analysis of compositions of microbiomes with bias correction](https://www.nature.com/articles/s41467-020-17041-7)
+
+[ANCON-BC part 2: Analysis of microbial compositions: a review of normalization and differential abundance analysis](https://www.nature.com/articles/s41522-020-00160-w)
+
+# Beta diversity
+
+[Compositionally Aware Phylogenetic Beta-Diversity Measures Better Resolve Microbiomes Associated with Phenotype](https://journals.asm.org/doi/10.1128/msystems.00050-22)
+
+[A Novel Sparse Compositional Technique Reveals Microbial Perturbations](https://journals.asm.org/doi/10.1128/msystems.00016-19)
+
+# alpha diversity
+
+[Rarefaction, Alpha Diversity, and Statistics](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02407/full)
+
+[Estimating diversity in networked ecological communities](https://academic.oup.com/biostatistics/article/23/1/207/5841114)
+
+[Improved detection of changes in species richness in high diversity microbial communities](https://academic.oup.com/jrsssc/article/66/5/963/7058270)
+
