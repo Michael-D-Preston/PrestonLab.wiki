@@ -14,6 +14,7 @@ Follow the first link for a relatively simple RPCA that you can using with minim
 OR read on...
 # RPCA Link
 
+[goodluck...](https://angusball.github.io/PrestonLab/RPCA.html)
 
 # RPCA citations
 
