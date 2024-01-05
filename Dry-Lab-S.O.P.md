@@ -1,6 +1,5 @@
 # **--> [[Start Here]] <--**
 
-[[Read me for order of operations]]
 
 # Table of contents
 
