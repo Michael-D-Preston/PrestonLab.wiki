@@ -1,7 +1,9 @@
 By Angus Ball
 
 # Introduction
-Welcome to the reading list! these papers are gonna be very dense and wide ranging. I'm not anticipating you'll want to read cover to cover so some tips. With the more review papers just read the sections of metabarcoding or amplicon sequencing. Metagenomics is not something you should be worrying within this analysis. Second with some of the heavier stat packages papers I'll be real, I didn't read exactly the code of how these programs work. I'd pay attention to the general statistical techniques used (i.e. matrix completion, linear models ect). BUT you should defiantly understand how these different packages are judged (e.g. sensitivity versus specificity, or type 1/2 errors ect). As long as you feel comfortable with your understanding of what you're using :-). 
+Welcome to the reading list! these papers are gonna be very dense and wide ranging. I'm not anticipating you'll want to read cover to cover so some tips. With the more review papers just read the sections of metabarcoding or amplicon sequencing. Metagenomics is not something you should be worrying within this analysis. Second with some of the heavier stat packages papers I'll be real, I didn't read exactly the code of how these programs work. I'd pay attention to the general statistical techniques used (i.e. matrix completion, linear models ect). BUT you should definitely understand how these different packages are judged (e.g. sensitivity versus specificity, or type 1/2 errors ect). As long as you feel comfortable with your understanding of what you're using :-). 
+
+PS. I'll be citing these papers through the specific analysis sections so don't feel like you need to read everything here before you start. You can do it piecemeal.
 
 Eitherway...
 
