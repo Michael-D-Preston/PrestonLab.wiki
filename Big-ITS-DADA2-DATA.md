@@ -63,7 +63,12 @@ pip install cutadapt
 python3 -m cutadapt --version
 ```
 > 3.7
-- The file path for cutadapt is then /home/aball/.local/bin/cutadapt
+- The file path for cutadapt is then /home/aball/.local/lib/python3.9/site-packages
+- you can check by running
+```
+python3 -m pip list -v
+```
+
 - Lets load up R
 ```
 module load gnu8
