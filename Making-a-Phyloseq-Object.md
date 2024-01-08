@@ -10,7 +10,10 @@ If you didn't go through DADA2 and someone's handed you a count and taxonomy tab
 This tutorial also shows you how to merge phyloseq objects. Say you had two samples that were analyzed in separate runs, normally you'd combine them in DADA2 as count tables using (mergeSequenceTables)[https://rdrr.io/bioc/dada2/man/mergeSequenceTables.html], but if you didn't run DADA2 yourself I show you how to combine two phyloseq objects here (you loose some taxonomy resolution using this method so if you have the option combine in DADA2.
 
 # Link
-DEPRICATED (i.e. dont use) [Making a phyloseq object](https://angusball.github.io/PrestonLab/Creating_a_Phyloseq_Object.html)
+
+[How to make a phyloseq object]([Importing data from DADA2 via Phyloseq.nb.html](https://github.com/AngusBall/PrestonLab/blob/main/docs/Importing%20data%20from%20DADA2%20via%20Phyloseq.nb.html))
+
+[DEPRICATED (i.e. dont use)](https://angusball.github.io/PrestonLab/Creating_a_Phyloseq_Object.html)
 
 # Citations
 Citations in R are hard, here are all the packages you use and how to cite them, but you don't necessarily need to cite all of them? Depends on the ethical considerations regarding data management packages (always cite statistical packages).
