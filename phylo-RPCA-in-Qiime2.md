@@ -34,7 +34,7 @@ Then activate Qiime2 and run this import command, it should generate a .qza file
 ```
 qiime tools import --input-path ps.biom --type 'FeatureTable[Frequency]' --input-format BIOMV100Format --output-path ps.qza
 ```
-
+```
 qiime tools import --input-path asv_biom.biom --type 'FeatureTable[Frequency]' --input-format BIOMV100Format --output-path ts_feature-table.qza
 Imported asv_biom.biom as BIOMV100Format to ts_feature-table.qza
 (qiime2-amplicon-2023.9) aball@bang:~/phylo-RPCA/ULTRA$ qiime tools import --type 'FeatureData[Taxonomy]' --input-format HeaderlessTSVTaxonomyFormat --input-path tax.txt --output-path taxonomy.qza
@@ -60,4 +60,4 @@ qiime gemelli phylogenetic-rpca-with-taxonomy \
     --o-counts-by-node phylo-table.qza \
     --o-t2t-taxonomy phylo-taxonomy.qza
 
-
+```
