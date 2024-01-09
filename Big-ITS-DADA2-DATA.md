@@ -53,6 +53,7 @@ ssh computer1
 ```
 - Before starting in R we need to download cutadapt
 ```
+ cd /data/researchHome/\'Username\'
 wget https://bootstrap.pypa.io/get-pip.py
 python3 get-pip.py --user
 cd .local/bin
