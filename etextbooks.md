@@ -1,0 +1,32 @@
+By Angus Ball
+
+# Introduction
+This is a collated list of free etextbooks that could be useful. If you find something please update the list!
+
+## Biology textbooks
+
+- [Modern Statistics for Modern Biology](https://www.huber.embl.de/msmb/)
+- 
+
+## R
+- [Yet another R for data Science study guide](https://brshallo.github.io/r4ds_solutions/)
+- [R for Data Science](https://r4ds.had.co.nz/)
+- [R Graphics Cookbook 2nd ed](https://r-graphics.org/)
+- [ggplot2 cheat sheet](https://images.datacamp.com/image/upload/v1666806657/Marketing/Blog/ggplot2_cheat_sheet.pdf)
+- [tidyverse cheatsheet](https://prog.westdri.ca/2022_autumnschool/06_r_tidyverse/)
+
+## General Programing 
+- [Command-line bootcamp](http://korflab.ucdavis.edu/bootcamp.html)
+- [Introduction to Bash command line](https://wgpages.netlify.app/bash/)
+
+## Michael's personal textbooks
+This is a link to Michaels PERSONAL textbooks not intended to be distributed and only accessed by Michael. Within the list is:
+
+- Essential Cell Biology
+- Environmental and Low Temperature Geochemistry
+- Astronomy
+- The Canadian System of Soil Classification
+- Soil Sampling and Methods of Analysis
+- Digging into Canadian Soil
+
+Link: 
