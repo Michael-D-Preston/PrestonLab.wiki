@@ -12,5 +12,3 @@ This is a slow W.I.P of the current methods we use in the lab. Incomplete inform
 [[Dry Lab S.O.P]]
 
 
-
-[[How to write a S.O.P]]
