@@ -6,6 +6,9 @@ This is a slow W.I.P of the current methods we use in the lab. Incomplete inform
 [[Welcome to the PrestonLab Start Here]]
 
 
+[[Housekeeping lab files]]
+
+
 [[Wet Lab S.O.P]]
 
 
