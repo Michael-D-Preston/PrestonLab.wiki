@@ -36,6 +36,7 @@ This is the code you'll run, note the copy button --->
 > LisaProject
 - Reminder, copy/paste doesn't work in command line, copy like normal, but paste is right click!
 - Therefore our data is in /data/researchHome/aball/LisaProject
+- We want to remove the blank PCR samples because they aren't part of our sequences then we can continue the analysis
 - With our samples in the computer lets get into a compute cluster and start running code!
 - Find which compute clusters are available
 ```
