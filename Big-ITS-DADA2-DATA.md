@@ -176,7 +176,9 @@ can be read as create an object with the function split the string (the name) at
 i.e. you run the command and 
 
 >MI.M03992_0831.001.FLD_ill_028_i7---IDT_i5_8.LW43_R1.fastq.gz
+
 becomes
+
 >"MI.M03992" "0831.001.FLD" "ill" "028" "i7---IDT" "i5" "8.LW43" "R1.fastq.gz"
 
 ```
