@@ -170,7 +170,8 @@ MI.M03992_0831.001.FLD_ill_028_i7---IDT_i5_8.LW43_R1.fastq.gz
 the first function...
 
 ```
-get.sample.name <- function(fname) strsplit(basename(fname), "_")[[1]][7]
+get.sample.name <- function(fname) strsplit(basename(fname), "_")[[1]][7] #"_"<-split value, [7]<-save this one
+sample.names <- unname(sapply(cutFs, get.sample.name))
 ```
 can be read as create an object with the function split the string (the name) at every _ and keep the 7th one
 i.e. you run the command and 
@@ -181,10 +182,85 @@ becomes
 
 >"MI.M03992" "0831.001.FLD" "ill" "028" "i7---IDT" "i5" "8.LW43" "R1.fastq.gz"
 
+And since only the 7th is kept it becomes
+
+>"8.LW43"
+
+Then we repeat just to save the LW43 part of the name, because thats what we care about
 ```
-sample.names <- unname(sapply(cutFs, get.sample.name))
 get.sample.name.2 <- function(fname) strsplit(basename(fname), "[.]")[[1]][2]
 sample.names <- unname(sapply(sample.names, get.sample.name.2))
 head(sample.names)
 ```
->
+This takes 
+
+>"8.LW43"
+
+splits it by the period
+
+Note: the period is special in regex expressions so I have to enclose it in square brackets
+
+>"8" "LW43"
+
+Then we save the 2nd instance and the sample name becomes
+
+>"LW43"
+
+Huzzah! actual names that are good
+
+**This is also different**
+Because we aren't in Rstudio graphs are hard. I'm getting around this by creating objects that contain the graphs and plotting them in R studio later just to check they're fine.
+
+the command plot quality profile seems to have problems plotting multiple samples at once, so lets just spot check sample 1 
+```
+plotqualitybeforefilter<-plotQualityProfile(cutFs[1])
+saveRDS(plotqualitybeforefilterF, file = "/home/aball/lisadata/plotqualitybeforefilterF.rds")
+```
+
+You can then move this RDS object from the HPC to your home computer and then view it there
+
+same goes for cutRs not cutF
+```
+plotqualitybeforefilter<-plotQualityProfile(cutRs[1])
+saveRDS(plotqualitybeforefilterR, file = "/home/aball/lisadata/plotqualitybeforefilterR.rds")
+```
+
+```
+filtFs <- file.path(path.cut, "filtered", basename(cutFs))
+filtRs <- file.path(path.cut, "filtered", basename(cutRs))
+
+out <- filterAndTrim(
+  cutFs, #location of cut forward reads
+  filtFs, #location of where filtered forward reads will go
+  cutRs, #location of cut reverse reads
+  filtRs, #location of where filtered reverse reads will go
+  maxN = 0, #max number of ambiguous bases allowed in a read (dada2 REQUIRES 0 ambiguous bases)
+  maxEE = c(2, 2), #maxEE is the command that uses expected error rates to determine if a sample should be deleted (rather than using Q scores absolutely), 2 errors is the recommended value. Why is it a list? one for the forward reads one for the reverse
+  truncQ = 2, #truncates reads when any base pair quality score is 2 or below, why 2? illumina sequencing reports a 2 on really bad reads
+  minLen = 50, #minimum length of read, note for ITS region there is no max length
+  rm.phix = TRUE, #removes sequences of the bacteriophage PhiX which commonly contaminates NGS data
+  compress = TRUE, #compresses your files when its done
+  multithread = TRUE,
+  verbose=TRUE)  
+```
+
+Then lets give everything a look to make sure that we didn't destroy any samples
+
+```
+out
+```
+>MI.M03992_0831.001.FLD_ill_001_i7---IDT_i5_5.LW01_R1.fastq.gz    61606
+>MI.M03992_0831.001.FLD_ill_002_i7---IDT_i5_5.LW14_R1.fastq.gz    67617
+>MI.M03992_0831.001.FLD_ill_003_i7---IDT_i5_5.LW27_R1.fastq.gz    56732
+>MI.M03992_0831.001.FLD_ill_004_i7---IDT_i5_5.LW39_R1.fastq.gz    59140
+>MI.M03992_0831.001.FLD_ill_005_i7---IDT_i5_5.LW52_R1.fastq.gz    58358
+>MI.M03992_0831.001.FLD_ill_006_i7---IDT_i5_5.LW65_R1.fastq.gz    51118
+>                                                              reads.out
+>MI.M03992_0831.001.FLD_ill_001_i7---IDT_i5_5.LW01_R1.fastq.gz     38621
+>MI.M03992_0831.001.FLD_ill_002_i7---IDT_i5_5.LW14_R1.fastq.gz     38388
+>MI.M03992_0831.001.FLD_ill_003_i7---IDT_i5_5.LW27_R1.fastq.gz     41751
+>MI.M03992_0831.001.FLD_ill_004_i7---IDT_i5_5.LW39_R1.fastq.gz     42798
+>MI.M03992_0831.001.FLD_ill_005_i7---IDT_i5_5.LW52_R1.fastq.gz     36734
+>MI.M03992_0831.001.FLD_ill_006_i7---IDT_i5_5.LW65_R1.fastq.gz     34769
+
+I got an error again about the blank pcr sample. Should've just removed it earlier but alas
