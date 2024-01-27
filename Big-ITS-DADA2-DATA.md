@@ -211,9 +211,9 @@ Huzzah! actual names that are good
 **This is also different**
 Because we aren't in Rstudio graphs are hard. I'm getting around this by creating objects that contain the graphs and plotting them in R studio later just to check they're fine.
 
-the command plot quality profile seems to have problems plotting multiple samples at once, so lets just spot check sample 1 
+Might take a hot minute to plot everything, so you can spot check a couple samples. 
 ```
-plotqualitybeforefilter<-plotQualityProfile(cutFs[1])
+plotqualitybeforefilter<-plotQualityProfile(cutFs[1:2])
 saveRDS(plotqualitybeforefilterF, file = "/home/aball/lisadata/plotqualitybeforefilterF.rds")
 ```
 
@@ -221,7 +221,7 @@ You can then move this RDS object from the HPC to your home computer and then vi
 
 same goes for cutRs not cutF
 ```
-plotqualitybeforefilter<-plotQualityProfile(cutRs[1])
+plotqualitybeforefilter<-plotQualityProfile(cutRs[1:2])
 saveRDS(plotqualitybeforefilterR, file = "/home/aball/lisadata/plotqualitybeforefilterR.rds")
 ```
 
@@ -249,7 +249,9 @@ Then lets give everything a look to make sure that we didn't destroy any samples
 ```
 out
 ```
+
                                                                   reads.in
+
 >MI.M03992_0831.001.FLD_ill_001_i7---IDT_i5_5.LW01_R1.fastq.gz    61606
 
 >MI.M03992_0831.001.FLD_ill_002_i7---IDT_i5_5.LW14_R1.fastq.gz    67617
@@ -261,6 +263,7 @@ out
 >MI.M03992_0831.001.FLD_ill_005_i7---IDT_i5_5.LW52_R1.fastq.gz    58358
 
 >MI.M03992_0831.001.FLD_ill_006_i7---IDT_i5_5.LW65_R1.fastq.gz    51118
+
 
                                                                   reads.out
 
@@ -277,3 +280,44 @@ out
 >MI.M03992_0831.001.FLD_ill_006_i7---IDT_i5_5.LW65_R1.fastq.gz     34769
 
 I got an error again about the blank pcr sample. Should've just removed it earlier but alas
+
+
+
+Then we can plot the quality profiles again 
+
+```
+filterQPF<-plotQualityProfile(filtFs[1:2])
+saveRDS(filterQPF, file = "/home/aball/lisadata/filterQPF.rds")
+```
+
+and reverse reads
+
+```
+filterQPR<-plotQualityProfile(filtRs[1:2])
+saveRDS(filterQPR, file = "/home/aball/lisadata/filterQPR.rds")
+```
+
+Then time to learn errors
+
+```
+errF <- learnErrors(filtFs, multithread=TRUE)
+errR <- learnErrors(filtRs, multithread=TRUE)
+```
+**Different again**
+```
+ploterrF<-plotErrors(errF, nominalQ=TRUE)
+ploterrR<-plotErrors(errR, nominalQ=TRUE)
+saveRDS(ploterrF, file = "/home/aball/lisadata/ploterrF.rds")
+saveRDS(ploterrR, file = "/home/aball/lisadata/ploterrR.rds")
+```
+
+
+**Still different**
+
+```
+dadaFs <- dada(filtFs, err=errF, multithread=TRUE, pool = TRUE)
+dadaRs <- dada(filtRs, err=errR, multithread=TRUE, pool = TRUE)
+```
+
+
+Note: this won't work if you include samples with zero reads in them i.e from the blank pcr samples. I'm just gonna hand remove it now because Im lazy but don't it in your analysis when transferring your data
