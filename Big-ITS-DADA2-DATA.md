@@ -339,30 +339,43 @@ dim(seqtab)
 ```
 table(nchar(getSequences(seqtab)))
 ```
->136 144 149 150 158 161 163 164 169 176 177 178 179 180 184 185 186 187 188 189
-  1   1   1   1   3   1   1   1   2   1   1   1   1   2   2   1   2   2   1   2
-190 191 192 194 195 196 199 200 201 202 203 204 205 206 207 208 209 210 211 212
-  3   6   2   4   3   2   1   5   6   3   1   1   3  14   4  14  14  16  19  15
-213 214 215 216 217 218 219 220 221 222 223 224 225 226 229 230 231 232 233 234
- 13   7  13  11   2   7   9   2   6  11   3  10   8   2  21  24  17  87  50  79
-235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254
- 68 103 136 260 198  67 100  93  47  40  57  52  83  58  56  17  29  34  30  25
-255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274
- 34  19   9  24  17  16  13  25  20  24  10  15  14  14  19  24  20  19  11  20
-275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294
- 43  19  40  70  49  22  23  28  31  29  34  27  37  31  49  47  28  42  19  35
-295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314
- 28  45  45  48  39  38  30  30  42  32  21  30  34  30  27  33  43 106  24  21
-315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334
- 12  21  28  18  26  13  18  11  15  32  41  67 211 118  86  56 169  51 112  63
-335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354
-103  33  33  35  32  15  20  13   8  10  10   7   4  19   5   2   1   8   3   8
-355 356 357 358 359 360 361 362 364 365 366 368 369 370 372 373 374 375 377 378
-  4   6   2   4   5   4   3   5   3   4   1   2   1   3   2   3   2   2   2   2
-379 381 383 384 385 387 389 393 397 398 399 407 409 411 413 419 425 426 428 432
-  2   1   1   1   1   2   1   1   1   1   2   1   2   1   1   1   1   1   1   1
+
 
 ```
 seqtab.nochim <- removeBimeraDenovo(seqtab, method="consensus", multithread=TRUE, verbose=TRUE)
+dim(seqtab.nochim)
+```
+>[1]   95 4053
+only removed 1500 ASV's not too shabby!
+
+```
+sum(seqtab.nochim)/sum(seqtab)
+```
+>[1] 0.9530778
+
+but thats only a 5% loss of reads, fair enough
+
+```
+getN <- function(x) sum(getUniques(x))
+track <- cbind(out, sapply(dadaFs, getN), sapply(dadaRs, getN), sapply(mergers, getN),
+    rowSums(seqtab.nochim))
+colnames(track) <- c("input", "filtered", "denoisedF", "denoisedR", "merged", "nonchim")
+rownames(track) <- sample.names
+head(track)
+```
+I had alot of reads removed at the merge step... maybe I'll need to look into this
+
+https://dx.doi.org/10.15156/BIO/2938065
+in another putty tab
+```
+cd /home/aball/lisadata/
+wget 
+
+```
+unite.ref <- "/home/aball/lisadata/UNITE_database.fastq.gz"
+taxa <- assignTaxonomy(seqtab.nochim, #Sequnces
+                       unite.ref, #databse
+                       multithread = TRUE, 
+                       tryRC = FALSE)
 ```
 
