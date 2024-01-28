@@ -109,6 +109,9 @@ allOrients <- function(primer) {
         RevComp = Biostrings::reverseComplement(dna))
     return(sapply(orients, toString))  # Convert back to character vector
 }
+
+FWD <- "ACACTCTTTCCCTACACGACGCTCTTCCGATCTGTGAATCATCGAATCTTTGAA"
+REV <- "GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCTTCCTCCGCTTATTGATATGC"
 FWD.orients <- allOrients(FWD)
 REV.orients <- allOrients(REV)
 FWD.orients
@@ -117,7 +120,7 @@ fnFs.filtN <- file.path(path, "filtN", basename(fnFs)) # Put N-filtered files in
 fnRs.filtN <- file.path(path, "filtN", basename(fnRs))
 filterAndTrim(fnFs, fnFs.filtN, fnRs, fnRs.filtN, maxN = 0, multithread = TRUE)
 ```
-Hey! did you get a scary error message saying some whole samples didn't pass the filter? Don't immediately panic! For me these were just the blank PCR samples 
+ 
 
 ```
 primerHits <- function(primer, fn) {
@@ -214,16 +217,16 @@ Because we aren't in Rstudio graphs are hard. I'm getting around this by creatin
 
 Might take a hot minute to plot everything, so you can spot check a couple samples. 
 ```
-plotqualitybeforefilter<-plotQualityProfile(cutFs[1:2])
-saveRDS(plotqualitybeforefilterF, file = "/home/aball/lisadata/plotqualitybeforefilterF.rds")
+PQBF<-plotQualityProfile(cutFs[1:2])
+saveRDS(PQBF, file = "/home/aball/lisadata/PQBF.rds")
 ```
 
 You can then move this RDS object from the HPC to your home computer and then view it there
 
 same goes for cutRs not cutF
 ```
-plotqualitybeforefilter<-plotQualityProfile(cutRs[1:2])
-saveRDS(plotqualitybeforefilterR, file = "/home/aball/lisadata/plotqualitybeforefilterR.rds")
+PQBR<-plotQualityProfile(cutRs[1:2])
+saveRDS(PQBR, file = "/home/aball/lisadata/PQBR.rds")
 ```
 
 ```
@@ -280,7 +283,6 @@ out
 
 >MI.M03992_0831.001.FLD_ill_006_i7---IDT_i5_5.LW65_R1.fastq.gz     34769
 
-I got an error again about the blank pcr sample. Should've just removed it earlier but alas
 
 
 
@@ -319,6 +321,48 @@ saveRDS(ploterrR, file = "/home/aball/lisadata/ploterrR.rds")
 dadaFs <- dada(filtFs, err=errF, multithread=TRUE, pool = TRUE)
 dadaRs <- dada(filtRs, err=errR, multithread=TRUE, pool = TRUE)
 ```
+This takes literally 5 years to run so I'm gonna save these as RDS objects just incase something happens
 
+```
+saveRDS(dadaFs, file = "/home/aball/lisadata/dadaFs.rds")
+saveRDS(dadaRs, file = "/home/aball/lisadata/dadaRs.rds")
+```
 
-Note: this won't work if you include samples with zero reads in them i.e from the blank pcr samples. I'm just gonna hand remove it now because Im lazy but don't it in your analysis when transferring your data
+```
+mergers <- mergePairs(dadaFs, filtFs, dadaRs, filtRs, verbose=TRUE)
+seqtab <- makeSequenceTable(mergers)
+dim(seqtab)
+```
+>[1]   95 5536
+95 samples and 5536 unique ASV's between them!
+
+```
+table(nchar(getSequences(seqtab)))
+```
+>136 144 149 150 158 161 163 164 169 176 177 178 179 180 184 185 186 187 188 189
+  1   1   1   1   3   1   1   1   2   1   1   1   1   2   2   1   2   2   1   2
+190 191 192 194 195 196 199 200 201 202 203 204 205 206 207 208 209 210 211 212
+  3   6   2   4   3   2   1   5   6   3   1   1   3  14   4  14  14  16  19  15
+213 214 215 216 217 218 219 220 221 222 223 224 225 226 229 230 231 232 233 234
+ 13   7  13  11   2   7   9   2   6  11   3  10   8   2  21  24  17  87  50  79
+235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254
+ 68 103 136 260 198  67 100  93  47  40  57  52  83  58  56  17  29  34  30  25
+255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274
+ 34  19   9  24  17  16  13  25  20  24  10  15  14  14  19  24  20  19  11  20
+275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294
+ 43  19  40  70  49  22  23  28  31  29  34  27  37  31  49  47  28  42  19  35
+295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314
+ 28  45  45  48  39  38  30  30  42  32  21  30  34  30  27  33  43 106  24  21
+315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334
+ 12  21  28  18  26  13  18  11  15  32  41  67 211 118  86  56 169  51 112  63
+335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354
+103  33  33  35  32  15  20  13   8  10  10   7   4  19   5   2   1   8   3   8
+355 356 357 358 359 360 361 362 364 365 366 368 369 370 372 373 374 375 377 378
+  4   6   2   4   5   4   3   5   3   4   1   2   1   3   2   3   2   2   2   2
+379 381 383 384 385 387 389 393 397 398 399 407 409 411 413 419 425 426 428 432
+  2   1   1   1   1   2   1   1   1   1   2   1   2   1   1   1   1   1   1   1
+
+```
+seqtab.nochim <- removeBimeraDenovo(seqtab, method="consensus", multithread=TRUE, verbose=TRUE)
+```
+
