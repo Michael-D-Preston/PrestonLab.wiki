@@ -372,7 +372,10 @@ cd /home/aball/lisadata/
 wget 
 
 ```
-unite.ref <- "/home/aball/lisadata/UNITE_database.fastq.gz"
+
+```
+unite.ref <- "/home/aball/lisadata/UNITE_public_25.07.2023.fasta"
+
 taxa <- assignTaxonomy(seqtab.nochim, #Sequnces
                        unite.ref, #databse
                        multithread = TRUE, 
