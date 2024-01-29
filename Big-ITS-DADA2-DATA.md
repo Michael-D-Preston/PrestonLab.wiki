@@ -363,25 +363,43 @@ colnames(track) <- c("input", "filtered", "denoisedF", "denoisedR", "merged", "n
 rownames(track) <- sample.names
 head(track)
 ```
-I had alot of reads removed at the merge step... maybe I'll need to look into this
-
-https://dx.doi.org/10.15156/BIO/2938065
-in another putty tab
+We can look at the numbers but it'd be better if we could idk quickly compute the percent loss at each step.
 ```
-cd /home/aball/lisadata/
-wget 
+library(dplyr)
+track <- as.data.frame(track)
+track <- mutate(track, LossFiltering = 1 - filtered / input) #what is the percent loss of samples at filtering step
+track <- mutate(track, LossMerge = 1-  merged / filtered) #what is the percent loss at merge step
+```
+loss of 50% of reads during filtering is completely normal and chill. loss of 50-75% of reads after merging is not "completely normal and chill" ... I'll have to look into this on a sample by sample basis
+
+
+Okay! almost done! go downloaded the latest release of the UNITE (general fasta) database and upload it to the HPC. 
 
 ```
-
-```
-unite.ref <- "/home/aball/lisadata/UNITE_public_25.07.2023.fasta"
-
-UNITE_public_13.05.2014.fasta
-
+unite.ref <- "/home/aball/lisadata/sh_general_release_dynamic_s_25.07.2023.fasta" #this is where the database is 
 
 taxa <- assignTaxonomy(seqtab.nochim,
                        unite.ref,
                        multithread = TRUE, 
-                       tryRC = TRUE)
+                       tryRC = TRUE) #then assign taxonomy
+
+taxa.print <- taxa  # Removing sequence rownames for display only #creates a nice taxa file, we won't really use this but alas.
+rownames(taxa.print) <- NULL
+head(taxa.print)
 ```
 
+Okay!
+save your taxa, track, seqtab.nochim, and taxa.print
+```
+saveRDS(obj, "file")
+```
+
+Bring these files off of the HPC, onto your home computer and then create a phyloseq object!
+
+```
+library(phyloseq)
+ps <- phyloseq(otu_table(seqtab.nochim, taxa_are_rows = FALSE), tax_table(taxa))
+saveRDS(ps, file = "C:\\Users\\angus\\OneDrive\\Documents\\Story\\lisatestdataset\\ps.rds" )#add your file location here
+```
+
+And you're done!! unless you gotta figure out why a bunch of samples failed to merge, you can move into data analysis
