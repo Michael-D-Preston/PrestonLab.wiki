@@ -376,9 +376,12 @@ wget
 ```
 unite.ref <- "/home/aball/lisadata/UNITE_public_25.07.2023.fasta"
 
-taxa <- assignTaxonomy(seqtab.nochim, #Sequnces
-                       unite.ref, #databse
+UNITE_public_13.05.2014.fasta
+
+
+taxa <- assignTaxonomy(seqtab.nochim,
+                       unite.ref,
                        multithread = TRUE, 
-                       tryRC = FALSE)
+                       tryRC = TRUE)
 ```
 
