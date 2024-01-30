@@ -396,7 +396,30 @@ saveRDS(obj, "file")
 
 Bring these files off of the HPC, onto your home computer and then create a phyloseq object!
 
+Unfortunately, the seqtab.nochim has the stupid long names, heres the same code as earlier that created the nice names, but modified to change the names of the nochim object
 ```
+#gets names
+seqtab.nochim.df <-as.data.frame(seqtab.nochim)
+namesobj<- rownames(seqtab.nochim.df)
+
+#splits names up as above
+get.sample.name <- function(fname) strsplit(basename(fname), "_")[[1]][7] #"_"<-split value, [7]<-save this one
+sample.names <- unname(sapply(namesobj, get.sample.name))
+get.sample.name.2 <- function(fname) strsplit(basename(fname), "[.]")[[1]][2]
+sample.names <- unname(sapply(sample.names, get.sample.name.2))
+head(sample.names)
+
+#find and replaces names
+seqtab.nochim <-as.data.frame(seqtab.nochim)
+seqtab.nochim$names <- sample.names
+rownames(seqtab.nochim) <- seqtab.nochim$names
+seqtab.nochim <- select(seqtab.nochim, -"names")
+seqtab.nochim <- as.matrix(seqtab.nochim) #converts it back to a matric bc of otu_table command below
+
+
+#dont forget to load your sample data!
+Key <- read_csv("C:\\Users\\angus\\OneDrive - UNBC\\Angus Ball\\Lab work\\ULTRA\\They call me... data\\Angus-16S\\ultra to categories key.csv")
+
 library(phyloseq)
 ps <- phyloseq(otu_table(seqtab.nochim, taxa_are_rows = FALSE), tax_table(taxa))
 saveRDS(ps, file = "C:\\Users\\angus\\OneDrive\\Documents\\Story\\lisatestdataset\\ps.rds" )#add your file location here
