@@ -24,7 +24,6 @@
 ### [[Getting data off Genome Quebec]]
 # H
 ## **The High Profile Computer**
-### [[Getting UNBC HPC access]]
 ### [[The High Profile Computer at UNBC]]
 # P
 ## **Phyloseq**
