@@ -14,7 +14,8 @@
 ### [[DADA2]]
 ### [[Big ITS DADA2 DATA]]
 ### [DADA2 ITS test run](https://Michael-D-Preston.github.io/PrestonLab/DADA2%20script%20notebook.nb.html)
-## [[Differential abundance]]
+## **Differential Abundance** 
+### [[Differential abundance]]
 # E
 # F
 ## [[FUNGuild importing Data]]
