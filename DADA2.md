@@ -43,7 +43,7 @@ Congrats! Getting here means you have successfully gone through DADA2, now it's 
 Once you assign taxonomy you'll have to save your data and parse it into a phyloseq object, after than you can start data analyzing to your hearts content!!
 
 # The ...code 
-First you should start off with a test run on just a single sample on your home computer. This'll get you used to the code and I explain whats going on. This is an ITS workflow: [DADA2 ITS test run](https://angusball.github.io/PrestonLab/DADA2%20script%20notebook.nb.html)
+First you should start off with a test run on just a single sample on your home computer. This'll get you used to the code and I explain whats going on. This is an ITS workflow: [DADA2 ITS test run](https://Michael-D-Preston.github.io/PrestonLab/DADA2%20script%20notebook.nb.html)
 
 And when you're ready you can use the true script with the correct code when running on the UNBC HPC for ITS sequences: [[Big ITS DADA2 DATA]]
 
