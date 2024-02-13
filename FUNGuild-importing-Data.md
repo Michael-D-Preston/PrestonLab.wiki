@@ -3,9 +3,10 @@ FUNGuild is a program that attaches metabolism information to the taxons of fung
 
 # Link
 
-[FUNGuild importing data](https://angusball.github.io/PrestonLab/FUNGuild-Importing-Data.html)
+[FUNGuild importing data](https://Michael-D-Preston.github.io/PrestonLab/FUNGuild-Importing-Data.html)
 
 # Citations
+
 Citations in R are hard, here are all the packages you use and how to cite them, but you don't necessarily need to cite all of them? Depends on the ethical considerations regarding data management packages (always cite statistical packages).
 For this section please cite:
 
