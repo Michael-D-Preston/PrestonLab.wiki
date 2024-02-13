@@ -5,4 +5,4 @@ Want a (very) brief introduction to removing samples and taxa? ALSO because Im r
 
 
 # Link
-[You must know actual things now!?](https://angusball.github.io/PrestonLab/Removing_samples_and_taxa_and_saving_your_phyloseq_object.nb.html)
+[You must know actual things now!?](https://Michael-D-Preston.github.io/PrestonLab/Removing_samples_and_taxa_and_saving_your_phyloseq_object.nb.html)
