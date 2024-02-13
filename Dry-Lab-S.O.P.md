@@ -5,20 +5,38 @@
 # A
 ## [[Alpha Diversity measurements and tests]]
 # B
+## [[Bioinformatics reading list]] 
+## [[Beta Diversity]]
 # C
+## [[Compositionality and You]]
 # D
+## **DADA2**
+### [[DADA2]]
+### [[Big ITS DADA2 DATA]]
+### [DADA2 ITS test run](https://Michael-D-Preston.github.io/PrestonLab/DADA2%20script%20notebook.nb.html)
+## [[Differential abundance]]
 # E
 # F
 ## [[FUNGuild importing Data]]
 # G
-## [[Getting data off Genome Quebec]]
-## [[Getting UNBC HPC access]]
+## **Genome Quebec**
+### [[Getting data off Genome Quebec]]
+# H
+## **The High Profile Computer**
+### [[Getting UNBC HPC access]]
+### [[The High Profile Computer at UNBC]]
 # P
-## [[Making a Phyloseq Object]]
+## **Phyloseq**
+### [[Making a Phyloseq Object]]
+### [[Removing samples and taxa and saving your phyloseq object]]
+# Q
+## **Qiime2**
+### [[Qiime2]]
+### [[phylo-RPCA in Qiime2]]
+### [[Exporting your data to qiime2]]
 # R
-## [[Removing samples and taxa and saving your phyloseq object]]
 ## [[Relative Abundance Graphs]]
 # T
-## [[The High Profile Computer at UNBC]]
+## 
 # W
 ## 
