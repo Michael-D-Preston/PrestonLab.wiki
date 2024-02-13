@@ -16,7 +16,7 @@ You can follow this tutorial page through, and I'll regularly give papers to rea
 1. You think your computer has the beans to do what needs to be done? Time to get on unbc's high performance computer
    - [[The High Profile Computer at UNBC]]
    - Then use DADA2 to process your raw data... 
-   -[[DADA2]]
+   - [[DADA2]]
 
 # Processed data and Data analysis
 Sweet you completed DADA2 and all it entails! Time for data analysis.
