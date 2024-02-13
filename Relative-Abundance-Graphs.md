@@ -10,7 +10,7 @@ Relative abundance graphs are great! But relative abundance graphs can be create
 
 # Link
 
-[Click me... if you dare](https://angusball.github.io/PrestonLab/Relative_Abundance_Graphs.nb.html)
+[Click me... if you dare](https://Michael-D-Preston.github.io/PrestonLab/Relative_Abundance_Graphs.nb.html)
 
 # Citations
 
