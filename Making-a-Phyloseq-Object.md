@@ -11,9 +11,9 @@ This tutorial also shows you how to merge phyloseq objects. Say you had two samp
 
 # Link
 
-[How to make a phyloseq object](https://angusball.github.io/PrestonLab/Importing%20data%20from%20DADA2%20via%20Phyloseq.nb.html)
+[How to make a phyloseq object](https://Michael-D-Preston.github.io/PrestonLab/Importing%20data%20from%20DADA2%20via%20Phyloseq.nb.html)
 
-[DEPRICATED (i.e. dont use)](https://angusball.github.io/PrestonLab/Creating_a_Phyloseq_Object.html)
+[DEPRICATED (i.e. dont use)](https://Michael-D-Preston.github.io/PrestonLab/Creating_a_Phyloseq_Object.html)
 
 # Citations
 Citations in R are hard, here are all the packages you use and how to cite them, but you don't necessarily need to cite all of them? Depends on the ethical considerations regarding data management packages (always cite statistical packages).
