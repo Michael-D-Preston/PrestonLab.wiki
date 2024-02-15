@@ -9,6 +9,10 @@ If you didn't go through DADA2 and someone's handed you a count and taxonomy tab
 # A note on merging phyloseq objects 
 This tutorial also shows you how to merge phyloseq objects. Say you had two samples that were analyzed in separate runs, normally you'd combine them in DADA2 as count tables using (mergeSequenceTables)[https://rdrr.io/bioc/dada2/man/mergeSequenceTables.html], but if you didn't run DADA2 yourself I show you how to combine two phyloseq objects here (you loose some taxonomy resolution using this method so if you have the option combine in DADA2.
 
+# A note on importing data
+THis tutorial assumes someone has given you a textfile containing the taxonomy and OTU tables associated with your project, but they could've given you a csv file, or a R object. It's all okay as long as your data looks like MetaG (the OTU table), or Tax (the taxonomy table)
+
+
 # Link
 
 [How to make a phyloseq object](https://Michael-D-Preston.github.io/PrestonLab/Importing%20data%20from%20DADA2%20via%20Phyloseq.nb.html)
