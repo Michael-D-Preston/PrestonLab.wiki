@@ -1,4 +1,4 @@
-# **----> [[Start Here]] <----**
+# **----> [[Start Here for a Metabarcoding Pipeline]] <----**
 **^^^^^^^^^^^^^^^^^^^^^^^^^^**
 # Table of contents
 
