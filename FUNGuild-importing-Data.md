@@ -1,3 +1,7 @@
+By Angus Ball
+
+# ** NOTE: THIS PAGE IS DEPRECATED PLEASE USE [[FungalTraits importing Data]] its a better database**
+
 # Introduction
 FUNGuild is a program that attaches metabolism information to the taxons of fungi produced by metabarcoding. To use the below tutorial you are expected to have finished the DADA2 pipeline, but have yet to create a phyloseq object, BUT because I'm lazy I don't explain the phyloseq code within this documentation, see [[Making-a-Phyloseq-Object]] to understand what the phyloseq code is doing
 
