@@ -19,6 +19,7 @@
 # E
 # F
 ## [[FUNGuild importing Data]]
+## [[FungalTraits importing Data]]
 # G
 ## **Genome Quebec**
 ### [[Getting data off Genome Quebec]]
