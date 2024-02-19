@@ -22,8 +22,9 @@ You can follow this tutorial page through, and I'll regularly give papers to rea
 Sweet you completed DADA2 and all it entails! Time for data analysis.
 1. First you must make a phyloseq object Making a Phyloseq Object]], this is how your data is "held" for data analysis programs
    - [[Making a Phyloseq Object]]
-   - Hey do you like Fun and or guilds? if you want to use FUNGuild go read how to make a phyloseq object and then go here
-     - [[FUNGuild importing Data]]
+   - Hey do you like Fun and or guilds? if you want to use FUNGuild or FungalTraits go read how to make a phyloseq object and then go here
+     - [[FungalTraits importing Data]]
+     - [[FUNGuild importing Data]] NOTE: FUNGuild, however fun, is deprecated, use Fungaltraits
 
 
 1. Sweet! After making a phyloseq object go make a relative abundance graph of a high level domain like kingdom or phylum. Do NOT hide samples under <1% abundance.
