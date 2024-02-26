@@ -44,6 +44,7 @@ Eitherway, why is DivNet good?
 2) it uses covariate information
 3) addresses for sampling depth
 4) more sensitive to very rare species (singleton count level) compared to other packages
+
 Why is DivNet Bad?
 1) it poorly estimates diversity when datasets are based on [LV-models](https://en.wikipedia.org/wiki/Competitive_Lotka%E2%80%93Volterra_equations)
 2) Has a higher standard error compared to other models (of significantly different design)
