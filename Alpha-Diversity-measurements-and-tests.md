@@ -55,7 +55,7 @@ Why is DivNet Bad?
 By adding covariate information to the samples, we can determine the amount of rare taxa that are lost through measurement error and including them in the diversity metric. For example if we have two soil samples and a water sample, in theory the two soil samples will have the same diversity because they come from the same location/population. But because of the subsampling and the random chance associated with next gen sequencing the two soil samples will inevitably end up with slightly different species (particularly when looking at rare taxa). BUT since we know they are subsections from the same population, we can assume that all the rare taxa present in soil sample 1 are also present in soil sample 2 and vise versa. Therefore DivNet uses this covariate information (i.e. soil versus water samples) to leverage all the observed reads across samples to determine the species richness of a specific type of sample. This means using this method all the soil samples will have the same diversity compared to water samples at the benefit of greater accuracy. (you can of course add more covariate information this soil sample is from plot A and this one is from plot B ect).
 
 # Final note
-All in all DivNet seems to be a good, widely used, well documented, balance between new tech that addresses serious concerns (i.e. compositionality) and its own share of issues that are seen within other program's. 
+All in all DivNet seems to be a good, widely used, well documented, balance between new tech that addresses serious concerns (i.e. compositionality) but has its own share of issues that are seen within other program's. 
 
 # Link
 
