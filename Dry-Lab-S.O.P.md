@@ -7,6 +7,7 @@
 # B
 ## [[Bioinformatics reading list]] 
 ## [[Beta Diversity]]
+## [[Exporting your data to BIOM format]]
 # C
 ## [[Compositionality and You]]
 # D
@@ -34,7 +35,6 @@
 ## **Qiime2**
 ### [[Qiime2]]
 ### [[phylo-RPCA in Qiime2]]
-### [[Exporting your data to qiime2]]
 # R
 ## [[Relative Abundance Graphs]]
 ## **R**
