@@ -31,6 +31,8 @@
 ## **Phyloseq**
 ### [[Making a Phyloseq Object]]
 ### [[Removing samples and taxa and saving your phyloseq object]]
+## **PICRUSt2**
+### [[PICRUSt2]]
 # Q
 ## **Qiime2**
 ### [[Qiime2]]
