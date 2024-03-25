@@ -1,0 +1,74 @@
+By Angus Ball
+
+# Introduction
+
+I have just read the starts of this tutorial but it is already aiming to make itself look VERY complicated alas... I will be linking to the original tutorial for it alot. Well time to cry.
+
+This tutorial will be in three parts
+
+1. Getting your data into a biom format 
+
+1. Running PICRUSt2 on your linux box (or HPC)
+
+1. Running the analysis of the PICRUSt2 data in R
+
+If you're emotionally ready (I'm not) heres some pre-reading
+
+First go read this paper: [PICRUSt2 paper](https://www.nature.com/articles/s41587-020-0548-6)
+
+Here's the github: [PICRUSt2 github](https://github.com/picrust/picrust2)
+
+Heres a list of [limitations with this kind of analysis](https://github.com/picrust/picrust2/wiki/Key-Limitations)
+
+A link to the [main tutorial](https://github.com/picrust/picrust2/wiki/PICRUSt2-Tutorial-(v2.5.2)#tutorial-dataset)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Citations to cite PICRUSt2:
+
+Based on this [link](https://github.com/picrust/picrust2/wiki)
+
+PICRUSt2
+
+Douglas, G.M., Maffei, V.J., Zaneveld, J.R., Yurgel, S.N., Brown, J.R., Taylor, C.M., Huttenhower, C., Langille, M.G.I., 2020. PICRUSt2 for prediction of metagenome functions. Nat Biotechnol 38, 685–688. https://doi.org/10.1038/s41587-020-0548-6
+
+HMMER
+
+HMMER 3.4 (Aug 2023); Copyright (C) 2023 Howard Hughes Medical Institute; http://hmmer.org/
+
+EPA-NG
+
+Barbera, P., Kozlov, A.M., Czech, L., Morel, B., Darriba, D., Flouri, T., Stamatakis, A., 2018. Data from: EPA-ng: massively parallel evolutionary placement of genetic sequences. https://doi.org/10.5061/DRYAD.KB505NC
+
+gappa
+
+Czech, L., Barbera, P., Stamatakis, A., 2020. Genesis and Gappa: processing, analyzing and visualizing phylogenetic (placement) data. Bioinformatics 36, 3263–3265. https://doi.org/10.1093/bioinformatics/btaa070
+
+castor
+
+Louca, S., Doebeli, M., 2018. Efficient comparative phylogenetics on large trees. Bioinformatics 34, 1053–1055. https://doi.org/10.1093/bioinformatics/btx701
+
+SEPP 
+
+Mirarab, S., Nguyen, N., Warnow, T., 2011. SEPP: SATé-Enabled Phylogenetic Placement, in: Biocomputing 2012. Presented at the Proceedings of the Pacific Symposium, WORLD SCIENTIFIC, Kohala Coast, Hawaii, USA, pp. 247–258. https://doi.org/10.1142/9789814366496_0024
+
+MinPath 
+
+Ye, Y., Doak, T.G., 2009. A Parsimony Approach to Biological Pathway Reconstruction/Inference for Genomes and Metagenomes. PLoS Comput Biol 5, e1000465. https://doi.org/10.1371/journal.pcbi.1000465
