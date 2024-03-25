@@ -37,6 +37,8 @@
 ### [[Exporting your data to qiime2]]
 # R
 ## [[Relative Abundance Graphs]]
+## **R**
+### [[Importing data into R]]
 # T
 ## 
 # W
