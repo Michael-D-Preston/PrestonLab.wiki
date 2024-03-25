@@ -121,7 +121,7 @@ So Hey you made it into qiime2 congrats! Now you can do all your qiime2 needs if
 # Importing Data
 Since we did our data analysis in R we have a phyloseq object with our data, unfortunately qiime doesnt support this kind of object so we need a .BIOM file and more. To start export your data using this tutorial (Yes its a bad sign I decided to make a separate page for this):
 
-[[Exporting your data to qiime2]]
+[[Exporting your data to BIOM format]]
 
 This next step will depend on how you are running qiime, if you are using the HPC use the previously described ways to move data into the HPC: [[The High Profile Computer at UNBC]]
 
