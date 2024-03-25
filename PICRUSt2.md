@@ -22,8 +22,9 @@ Heres a list of [limitations with this kind of analysis](https://github.com/picr
 
 A link to the [main tutorial](https://github.com/picrust/picrust2/wiki/PICRUSt2-Tutorial-(v2.5.2)#tutorial-dataset)
 
+# Part one the Crying begins: Getting your data into a BIOM format
 
-
+It's harder than it looks! Click [this link](https://github.com/Michael-D-Preston/PrestonLab/wiki/Exporting-your-data-to-BIOM-format)
 
 
 
