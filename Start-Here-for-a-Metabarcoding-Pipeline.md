@@ -27,7 +27,9 @@ Sweet you completed DADA2 and all it entails! Time for data analysis.
    - Hey do you like Fun and or guilds? if you want to use FUNGuild or FungalTraits go read how to make a phyloseq object and then go here
      - [[FungalTraits importing Data]]
      - [[FUNGuild importing Data]] NOTE: FUNGuild, however fun, is deprecated, use Fungaltraits
-
+   - Hey do you like Fun and or guilds? But HATE fungi? What if you wanted to assign functional genes to bacterial sequences? you'd need to use PICRUSt2
+     - I haven't written the tutorial for this yet but it looks COMPLICATED so maybe run some of the other analyzes first to get a good grip on R first
+     - [[PICRUSt2]]
 
 1. Sweet! After making a phyloseq object go make a relative abundance graph of a high level domain like kingdom or phylum. Do NOT hide samples under <1% abundance.
    - [[Relative Abundance Graphs]]
