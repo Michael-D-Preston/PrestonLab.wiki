@@ -19,7 +19,10 @@ You can follow this tutorial page through, and I'll regularly give papers to rea
 
 # Processed data and Data analysis
 Sweet you completed DADA2 and all it entails! Time for data analysis.
-1. First you must make a phyloseq object Making a Phyloseq Object]], this is how your data is "held" for data analysis programs
+1. First you must make a phyloseq object Making a Phyloseq Object, this is how your data is "held" for data analysis programs
+   - Start by a quick and dirty introduction into how to import data into R and what your data should look like
+   - [[Importing data into R]]
+   - then go make your phyloseq object
    - [[Making a Phyloseq Object]]
    - Hey do you like Fun and or guilds? if you want to use FUNGuild or FungalTraits go read how to make a phyloseq object and then go here
      - [[FungalTraits importing Data]]
