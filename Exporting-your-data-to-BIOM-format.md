@@ -2,6 +2,18 @@ By Angus Ball
 
 # **This page is unfinished**
 
+
+
+
+
+
+
+
+
+
+
+
+# **Below is when this tutorial was QIIME2 specific, maybe i'll have to make another page idk man**
 # Introduction
 Sometimes life suchs and this has been a multiday effort in sucking. I dont like qiime2's file structure and neither should you, eitherway lets get this over with, we need 3 seperate files to use in qiime, a metadata file, an otu table, and a taxonomy table. Lets start simple
 
