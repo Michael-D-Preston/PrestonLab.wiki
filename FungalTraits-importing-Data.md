@@ -3,6 +3,12 @@ By Angus Ball
 # Introduction
 Fungaltraits is a program that attaches metabolism information to the taxons of fungi produced by metabarcoding. To use the below tutorial you are expected to have finished the DADA2 pipeline, but have yet to create a phyloseq object, BUT because I'm lazy I don't explain the phyloseq code within this documentation, see [[Making-a-Phyloseq-Object]] to understand what the phyloseq code is doing
 
+
+# Required Reading
+haha get rekt go read this paper. It's large but it does a very good job overviewing both fungal and bacterial functional annotation
+
+[Inferring microbiota functions from taxonomic genes: a review](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giab090/6505123)
+
 # Link
 
 [Fungaltraits importing data](https://Michael-D-Preston.github.io/PrestonLab/Fungal_traits_notebook.nb.html)
