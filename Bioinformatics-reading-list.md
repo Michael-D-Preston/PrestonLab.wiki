@@ -51,3 +51,6 @@ Eitherway...
 
 [Improved detection of changes in species richness in high diversity microbial communities](https://academic.oup.com/jrsssc/article/66/5/963/7058270)
 
+# Functional annotation
+
+[Inferring microbiota functions from taxonomic genes: a review](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giab090/6505123)
