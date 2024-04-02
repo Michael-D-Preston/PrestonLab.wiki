@@ -79,3 +79,7 @@ Mirarab, S., Nguyen, N., Warnow, T., 2011. SEPP: SATé-Enabled Phylogenetic Plac
 MinPath 
 
 Ye, Y., Doak, T.G., 2009. A Parsimony Approach to Biological Pathway Reconstruction/Inference for Genomes and Metagenomes. PLoS Comput Biol 5, e1000465. https://doi.org/10.1371/journal.pcbi.1000465
+
+ggpicrust2
+
+Chen Yang, Aaron Burberry, Jiahao Mai, Liangliang Zhang. (2023). ggpicrust2: an R package for PICRUSt2 predicted functional profile analysis and visualization. arXiv preprint arXiv:2303.10388.
