@@ -41,7 +41,7 @@ Go read my hamfisted attempt to make qiime2 compatible phyloseq objects and move
 Then activate Qiime2 and run this import command, it should generate a .qza file
 
 ```
-qiime tools import --input-path ps.biom --type 'FeatureTable[Frequency]' --input-format BIOMV100Format --output-path ps.qza
+qiime tools import --input-path ULTRA_biom_bracketsandtaxfixed.biom --type 'FeatureTable[Frequency]' --input-format BIOMV100Format --output-path ps.qza
 ```
 ```
 qiime tools import --input-path asv_biom.biom --type 'FeatureTable[Frequency]' --input-format BIOMV100Format --output-path ts_feature-table.qza
@@ -62,7 +62,7 @@ qiime phylogeny align-to-tree-mafft-fasttree \
  --o-masked-alignment masked-aligned-rep-seqs.qza \
  --o-tree unrooted-tree.qza \
  --o-rooted-tree rooted-tree.qza \
- --p-n-threads 14
+ --p-n-threads 10
 
 
 qiime gemelli phylogenetic-rpca-with-taxonomy \
