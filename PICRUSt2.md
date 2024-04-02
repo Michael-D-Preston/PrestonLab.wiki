@@ -2,11 +2,11 @@ By Angus Ball
 
 # Introduction
 
-I have just read the starts of this tutorial but it is already aiming to make itself look VERY complicated alas... I will be linking to the original tutorial for it alot. Well time to cry.
+Picrust2 isn't actually that bad. They've taken quite a few steps to make sure its very easy to use. That being said its an R/linux mix program so make sure you have access to a linux box of some kind.
 
 This tutorial will be in three parts
 
-1. Getting your data into a biom format 
+1. Getting your data into a Picrust format (an otu table) 
 
 1. Running PICRUSt2 on your linux box (or HPC)
 
@@ -22,7 +22,7 @@ Heres a list of [limitations with this kind of analysis](https://github.com/picr
 
 A link to the [main tutorial](https://github.com/picrust/picrust2/wiki/PICRUSt2-Tutorial-(v2.5.2)#tutorial-dataset)
 
-# Part one the Crying begins: Getting your data into a BIOM format
+# Part one the Crying begins: Getting your data into an OTU format
 
 It's harder than it looks! Click [this link](https://Michael-D-Preston.github.io/PrestonLab/Creating%20a%20tsv%20file%20from%20your%20phyloseq%20object.nb.html)
 
@@ -30,7 +30,7 @@ It's harder than it looks! Click [this link](https://Michael-D-Preston.github.io
 
 [[Running PICRUSt2]]
 
-it... just worked? I didnt need to make another tutorial but alas
+it... just worked? I didnt need to make another tutorial page but alas
 
 # part three maybe it'll be okay?: analyzing PICRUSt2 data in R
 
