@@ -100,6 +100,8 @@ Then we can install conda, but this is chunky and will take awhile, tell conda t
 conda config --set default_threads 10
 ```
 
+Make sure you get the newest distribution!
+
 ```
 wget https://data.qiime2.org/distro/amplicon/qiime2-amplicon-2023.9-py38-linux-conda.yml &&
 conda env create -n qiime2-amplicon-2023.9 --file qiime2-amplicon-2023.9-py38-linux-conda.yml &&
@@ -110,7 +112,7 @@ rm qiime2-amplicon-2023.9-py38-linux-conda.yml
 
 - enter qiime through conda
 ```
-conda activate qiime2-amplicon-2023.9
+conda activate qiime2-amplicon-2024.2
 ```
 
 - test to see if it worked 
