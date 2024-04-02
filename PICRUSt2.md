@@ -26,8 +26,6 @@ A link to the [main tutorial](https://github.com/picrust/picrust2/wiki/PICRUSt2-
 
 It's harder than it looks! Click [this link](https://Michael-D-Preston.github.io/PrestonLab/Creating%20a%20tsv%20file%20from%20your%20phyloseq%20object.nb.html)
 
-Creating%20a%20tsv%20file%20from%20your%20phyloseq%20object.nb.html
-
 # Part two the return of the Crying: running PICRUSt2
 
 [[Running PICRUSt2]]
