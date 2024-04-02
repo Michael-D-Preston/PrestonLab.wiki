@@ -22,3 +22,11 @@ This is the code you'll run, note the copy button --->
 # installation
 
 ```
+wget https://github.com/picrust/picrust2/archive/v2.5.2.tar.gz
+tar xvzf  v2.5.2.tar.gz
+cd picrust2-2.5.2/
+conda env create -f picrust2-env.yaml
+conda activate picrust2
+pip install --editable .
+```
+PS that period is important
