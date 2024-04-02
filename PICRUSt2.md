@@ -26,11 +26,15 @@ A link to the [main tutorial](https://github.com/picrust/picrust2/wiki/PICRUSt2-
 
 It's harder than it looks! Click [this link](https://github.com/Michael-D-Preston/PrestonLab/wiki/Exporting-your-data-to-BIOM-format)
 
-#Part two the return of the Crying
+# Part two the return of the Crying: running PICRUSt2
 
 [[Running PICRUSt2]]
 
+it... just worked? I didnt need to make another tutorial but alas
 
+# part three maybe it'll be okay?: analyzing PICRUSt2 data in R
+
+[[Analyzing PICRUSt2 data]]
 
 
 
