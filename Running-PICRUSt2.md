@@ -30,3 +30,10 @@ conda activate picrust2
 pip install --editable .
 ```
 PS that period is important
+
+
+
+# running the pipeline
+```
+picrust2_pipeline.py -s rep-seqs.fna -i OTU.txt -o picrust2_out_pipeline -p 10
+```
