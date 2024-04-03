@@ -18,4 +18,4 @@ Please definitely give these papers a run through, Aldex was simple to use becau
 
 # Link
 
-[Believe it.. or not?](https://Michael-D-Preston.github.io/PrestonLab/Aldex_notebook.html)
+[Aldex2](https://Michael-D-Preston.github.io/PrestonLab/Aldex_notebook.html)
