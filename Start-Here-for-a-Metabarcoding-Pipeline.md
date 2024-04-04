@@ -47,3 +47,4 @@ Sweet you completed DADA2 and all it entails! Time for data analysis.
    - [[Alpha Diversity measurements and tests]]
    - [[Beta Diversity]]
    - [[Differential abundance]]
+   - [[Network analysis]]
