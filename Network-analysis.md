@@ -13,6 +13,8 @@ This is a good paper for an oversight of what network analysis actually is (Read
 
 Go watch this youtube video for a verbal explanation of network analysis: [From hairballs to hypotheses: network analysis... - Karoline Faust - MICROBIOME - ISMB/ECCB 2023](https://www.youtube.com/watch?v=LuhrWf9t_oM)
 
+[Open challenges for microbial network construction and analysis](https://academic.oup.com/ismej/article/15/11/3111/7474352)
+
 Also give this bad boy a proper read for a comparison of network analysis methods: [Network analysis methods for studying microbial communities: A mini review](https://www.csbj.org/article/S2001-0370(21)00182-3/fulltext)
 
 
