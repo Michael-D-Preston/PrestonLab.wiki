@@ -15,6 +15,8 @@ Go watch this youtube video for a verbal explanation of network analysis: [From 
 
 [Open challenges for microbial network construction and analysis](https://academic.oup.com/ismej/article/15/11/3111/7474352)
 
+I'm so sorry... This is 19 pages of heavy hard text. I take no joy in making it a required reading and yet it is. Mercy: [From diversity to complexity: Microbial networks in soils](https://www.sciencedirect.com/science/article/pii/S003807172200061X?via%3Dihub)
+
 Also give this bad boy a proper read for a comparison of network analysis methods: [Network analysis methods for studying microbial communities: A mini review](https://www.csbj.org/article/S2001-0370(21)00182-3/fulltext)
 
 
