@@ -21,7 +21,7 @@ Also give this bad boy a proper read for a comparison of network analysis method
 
 I've decided the package to use is NetCoMi, mostly for it's ability for comparative network analysis. If you plan on using this program go read the paper: [NetCoMi: network construction and comparison for microbiome data in R](https://academic.oup.com/bib/article/22/4/bbaa290/6017455)
 
-And as much as you emotionally can of the [supplementary data](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/bib/22/4/10.1093_bib_bbaa290/1/netcomi_supplement_bbaa290.pdf?Expires=1715447844&Signature=Klc8N5M0Ae9fJLKBDClsL0h-hgDnzk5-12IBD2rWtEulzb9KEanxal0nqcvrwNPVeTPfHG8XuTCLLDXv8LEcHHpCjqcYiof2yc5FeN~ff6N5eJFQw55ivDg5ulxpnW~E24wlL4pMJKYp6GXJRORNAgk7fN0XmQO-ekBGkfgGLwt7yO2-Q2SU-rX1V3iDvt9~Wgwf7GeiByoYbq2t8epd1h5oyiZVUUlXiusSObqcG2mJmydiSnZuiRoyIUS21CPqYHCOnSduexzAAYewa9dKQN4AXNl8BzuirQfR3iIjhLNuOKYBmRDqqxJmwBESWm8QWIjJpUi817pJtTAcotkdOA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
+And as much as you emotionally can of the [supplementary data](https://academic.oup.com/bib/article/22/4/bbaa290/6017455#supplementary-data)
  
 
 # Glossary of common terms
