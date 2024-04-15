@@ -1,5 +1,3 @@
-By Angus Ball
-
 # Introduction
 
 
