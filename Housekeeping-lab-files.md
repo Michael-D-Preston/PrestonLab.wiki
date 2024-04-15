@@ -1,7 +1,7 @@
 By Angus Ball
 
 # Introduction
-Managing a lab is hard :(, to keep things organized here are some files you NEED to keep updated.
+
 
 
 Firstly, Need some lab space to do some work? Please RSVP a bench in this document: [Lab scheduling](https://gounbc-my.sharepoint.com/:x:/r/personal/mpreston_unbc_ca/Documents/Laboratory/Inventory/Lab%20scheduling.xlsx?d=w4399493961784c988032b34648e88b81&csf=1&web=1&e=tvJSUM)
