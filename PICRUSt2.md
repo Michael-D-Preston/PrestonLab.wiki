@@ -28,9 +28,49 @@ It's harder than it looks! Click [this link](https://Michael-D-Preston.github.io
 
 # Part two the return of the Crying: running PICRUSt2
 
-[[Running PICRUSt2]]
+## quick reference to how I'll format this part
+- This is the step
+
+```
+This is the code you'll run, note the copy button --->
+```
+
+> This is the output
+
+- Step 2
+	- These are bonus facts that I want to say, 
+	- or sub steps
+
+
+
+## installation of picrust
+
+Load up your linux box and install picrust
+
+```
+wget https://github.com/picrust/picrust2/archive/v2.5.2.tar.gz
+tar xvzf  v2.5.2.tar.gz
+cd picrust2-2.5.2/
+conda env create -f picrust2-env.yaml
+conda activate picrust2
+pip install --editable .
+```
+PS that period is important
+
+
+
+# running the pipeline
+
+Get in your picrust conda environment and run this command with your OTU and sequence files in the same folder you're in
+
+```
+picrust2_pipeline.py -s rep-seqs.fna -i OTU.txt -o picrust2_out_pipeline -p 10 --stratified --verbose
+```
 
 it... just worked? I didnt need to make another tutorial page but alas
+
+Pretty much its aying run the picrust python script (pipeline.py) with the sample info and otu table being rep-seqs.fna and otu.txt respectfully. Then the output (-o) iis a folder called picrust2_out_pipeline. Use 10 processors (-p 10) to run this (change it to the amount you have). include the stratified files (--stratified) and tell me about the progress (--verbose)
+
 
 # part three maybe it'll be okay?: analyzing PICRUSt2 data in R
 
