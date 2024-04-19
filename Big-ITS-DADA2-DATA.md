@@ -254,7 +254,7 @@ Then lets give everything a look to make sure that we didn't destroy any samples
 out
 ```
 
-                                                                  reads.in
+>                                                                  reads.in
 
 >MI.M03992_0831.001.FLD_ill_001_i7---IDT_i5_5.LW01_R1.fastq.gz    61606
 
@@ -269,7 +269,7 @@ out
 >MI.M03992_0831.001.FLD_ill_006_i7---IDT_i5_5.LW65_R1.fastq.gz    51118
 
 
-                                                                  reads.out
+>                                                                  reads.out
 
 >MI.M03992_0831.001.FLD_ill_001_i7---IDT_i5_5.LW01_R1.fastq.gz     38621
 
