@@ -11,7 +11,7 @@ haha get rekt go read this paper. It's large but it does a very good job overvie
 
 # Link
 
-[Fungaltraits importing data](https://Michael-D-Preston.github.io/PrestonLab/Fungal_traits_notebook.nb.html)
+[Fungaltraits importing data](https://Michael-D-Preston.github.io/PrestonLab/Fungal%20traits%20notebook%20Good%20data.nb.html)
 
 # Citations
 
