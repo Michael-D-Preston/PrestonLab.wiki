@@ -87,7 +87,7 @@ R
 What happens next depends on how the HPC works, so we'll assume you have all the packages you need ect.
 
 in R....
-This is pretty much the same as in the other R notebook [DADA2 ITS test run](https://angusball.github.io/PrestonLab/DADA2%20script%20notebook.nb.html) so I'll only explain the new weird stuff needed to work within the HPC
+This is pretty much the same as in the other R notebook [DADA2 ITS test run](https://angusball.github.io/PrestonLab/DADA2%20script%20notebook.nb.html) so I'll only explain the new weird stuff needed to work within the HPC. Hey btw if you are working with multiple primer sets its a pain in the ass and you just have to pipe multiple cutadapt sequences together. its the same code with fw1, and fw2 ect. Heres an example: [Multiple primers needed for cutadapt].
 
 ```
 library(dada2)
