@@ -20,4 +20,4 @@ This is useful when trying to interpret ALDEx2 (It explains bland altman, volcan
 
 # Link
 
-[Aldex2](https://Michael-D-Preston.github.io/PrestonLab/Aldex_notebook.html)
+[Aldex2](https://Michael-D-Preston.github.io/PrestonLab/Aldex%20notebook.html)
