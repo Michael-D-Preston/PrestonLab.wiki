@@ -77,8 +77,7 @@ Pretty much its aying run the picrust python script (pipeline.py) with the sampl
 So you want to analyze the picrust2 data, but you just got an absolute load of data and what does it all mean! Well the first major choice it seems it to use the KO (Kegg) data or the EC/MetaCyc data. Kegg seems to have a larger database than Metacyc, BUT after trying to use kegg it mapped to some weird pathways and the database seemed to be biased towards human pathways, not bacterial. So I recommend using Metacyc. An interesting thing to note is this data is formated almost exactly like an OTU and taxa table that phyloseq expects, and yknow what? All my analyzes are based on phyloseq objects so we're just going to convert the picrust data into a phyloseq object and then you can go into the various tutorials and just rerun them with this phyloseq data instead!
 
 
-[this is how to convert your picrust data into a phyloseq object, but if we're being honest you know how to do this already](https://Michael-D-Preston.github.io/PrestonLab/Creating%20a%20tsv%20file%20from%20your%20phyloseq%20object.nb.html)
-
+[this is how to convert your picrust data into a phyloseq object, but if we're being honest you know how to do this already](https://github.com/Michael-D-Preston/PrestonLab/blob/main/docs/Moving%20PICRUSt2%20data%20into%20a%20phyloseq%20object.nb.html)
 
 
 PS. I tried to use a program called ggpicrust. its an R package intentially made to analyze picrust data. Guess what? didn't work for squat (03-2024), so try at your own risk if you think you need to
