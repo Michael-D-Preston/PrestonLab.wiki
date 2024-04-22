@@ -300,7 +300,7 @@ filterQPR<-plotQualityProfile(filtRs[1:2])
 saveRDS(filterQPR, file = "/home/aball/lisadata/filterQPR.rds")
 ```
 
-Then time to learn errors
+Then time to learn errors **remmeber if you're using nextseq data error learning looks different, this tutorial is for Miseq data**
 
 ```
 errF <- learnErrors(filtFs, multithread=TRUE)
