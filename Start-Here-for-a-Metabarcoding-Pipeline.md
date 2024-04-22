@@ -12,7 +12,7 @@ You can follow this tutorial page through, and I'll regularly give papers to rea
 
 
 # Starting from raw data
-1. You think your computer has the beans to do what needs to be done? Time to get on unbc's high performance computer
+1. You think your computer has the beans to do what needs to be done? Maybe it does, but if you can't be asrsed waiting a day for the program to run time to get on unbc's high performance computer (Genuinely you _can_ do it on your home computer, but have a talk with me (angus) to see if you want to get on the hpc or just suffer for a day)
    - [[The High Profile Computer at UNBC]]
    - Then use DADA2 to process your raw data... 
    - [[DADA2]]
