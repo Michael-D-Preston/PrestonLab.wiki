@@ -87,6 +87,10 @@ Martin, M. (2011). Cutadapt removes adapter sequences from high-throughput seque
 
 If you are working with ITS data please cite the database you use. In the tutorial I use UNITE
 
-UNITE Database
+UNITE Database **Make sure this is the one you actually use**
 
 Abarenkov, Kessy; Zirk, Allan; Piirmann, Timo; Pöhönen, Raivo; Ivanov, Filipp; Nilsson, R. Henrik; Kõljalg, Urmas (2023): UNITE general FASTA release for Fungi 2. Version 18.07.2023. UNITE Community.
+
+Kenzie use this one:
+Abarenkov, Kessy; Zirk, Allan; Piirmann, Timo; Pöhönen, Raivo; Ivanov, Filipp; Nilsson, R. Henrik; Kõljalg, Urmas (2024): UNITE general FASTA release for eukaryotes 2. Version 04.04.2024. UNITE Community. https://doi.org/10.15156/BIO/2959335
+
