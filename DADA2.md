@@ -2,6 +2,10 @@
 After you get your data from genome Quebec we first need to process it to take out all the junk sequences and put it into a useable format. This is were the program DADA2 comes in. It does all this for you (yay).
 So ready to start the DADA2 pipeline? Well I'll present our labs process; however, no one can tell you how to something better than the people who made the product. I'll be going through everything in detail; however, the writers of this packages also have tutorials on the [DADA2 page](https://benjjneb.github.io/dada2/index.html)(the intro tutorial, ITS specific tutorial, BIG data, pooling samples, ect).
 
+# A quick note on computational speed and computers
+When I wrote the "Hey you need access to the super computer at unbc" thing i was surely mistaken. You CAN run this on your home laptop its just gonna take awhile... These kinds of programs require two things CPU and memory. a better or more CPUs increase speed and you need to have a certain amount of memory to be able to physically run dada2 (because of how the data is stored within commands). Dada2's whole thing is that the memory requirements are actually quite low so you can just run it on your home computer, it'll just take a bit. See the HPC (or the linux box I'm using) has 12 CPU's this means it can do most of these process 12x faster than your single cpu computer. When I ran kenzies 27 nextseq samples it took about 12-14 CPU hours. This means it'll take your single cpu computer around 12-14 hrs to run the whole dada2 pipeline, and it'll take me on the 12 CPU linux box about an hour.  
+
+
 # Overview of process
 Once you download your data off of genome Quebec or (insert other sequencing facility here) it can be in two forms, multiplexed or demultiplex, you'll need the demultiplexed data. 
 
