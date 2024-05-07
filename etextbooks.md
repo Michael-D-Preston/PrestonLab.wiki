@@ -3,6 +3,10 @@ By Angus Ball
 # Introduction
 This is a collated list of free etextbooks that could be useful. If you find something please update the list!
 
+## Stats texts books
+
+- [Introduction to machine learning (random forests)](https://cambiotraining.github.io/intro-machine-learning/index.html)
+
 ## Biology textbooks
 
 - [Modern Statistics for Modern Biology](https://www.huber.embl.de/msmb/)
