@@ -30,7 +30,7 @@ Then in R
 
 then in the linux box
 ```
- biom convert -i ITS-dada2_nochim_tax.txt -o table.from_txt_json.biom --table-type="OTU table" --to-json
+ biom convert -i OTU.txt -o OTU.biom --table-type="OTU table" --to-hdf5
 ```
 
 then in qiime2
