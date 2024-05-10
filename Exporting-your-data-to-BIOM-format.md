@@ -30,7 +30,7 @@ Then in R
 
 then in the linux box
 ```
- biom convert -i OTU.txt -o OTU.biom --table-type="OTU table" --to-hdf5
+ biom convert -i OTU.txt -o OTUbiomv210.biom --table-type="OTU table" --to-hdf5
 ```
 
 then in qiime2
