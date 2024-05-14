@@ -58,7 +58,13 @@ qiime tools import --input-path rep-seqs.fna --type 'FeatureData[Sequence]' --ou
 ```
 > Imported rep-seqs.fna as DNASequencesDirectoryFormat to rep-seqs.qza
 
-
+Import your metadata:
+```
+qiime metadata tabulate \
+    --m-input-file sample-metadata.txt \
+    --o-visualization sample-metadata.qzv
+```
+> Saved Visualization to: sample-metadata.qzv
 
 
 
