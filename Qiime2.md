@@ -114,6 +114,10 @@ rm qiime2-amplicon-2023.9-py38-linux-conda.yml
 ```
 conda activate qiime2-amplicon-2024.2
 ```
+Or depending on version
+```
+conda activate qiime2-amplicon-2023.9
+```
 
 - test to see if it worked 
 
