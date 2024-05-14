@@ -88,7 +88,7 @@ qiime empress community-plot\
     --i-feature-table table.qza\
     --i-pcoa phylo-ordination.qza\
     --m-sample-metadata-file sample-metadata.txt\
-    --m-feature-metadata-file phylo-taxonomy.qza\
+    --m-feature-metadata-file taxonomy.qza\
     --p-filter-missing-features\
     --p-number-of-features 50\
     --o-visualization phylo-rpca-empress.qzv
@@ -97,17 +97,25 @@ qiime empress community-plot\
 ```
 qiime diversity beta-group-significance \
     --i-distance-matrix phylo-distance.qza \
-    --m-metadata-file sample-metadata.tsv \
+    --m-metadata-file sample-metadata.txt \
     --m-metadata-column Amd \
     --p-method permanova \
-    --o-visualization phylo-BodySite_significance.qzv
+    --o-visualization phyloRPCA_Amd_significance.qzv
 ```
 
+```
+qiime diversity beta-group-significance \
+    --i-distance-matrix phylo-distance.qza \
+    --m-metadata-file sample-metadata.txt \
+    --m-metadata-column Inoculum\
+    --p-method permanova \
+    --o-visualization phyloRPCA_Inoculum_significance.qzv
+```
 ```
 qiime qurro loading-plot \
     --i-ranks phylo-ordination.qza \
     --i-table phylo-table.qza \
-    --m-sample-metadata-file sample-metadata.tsv \
-    --m-feature-metadata-file phylo-taxonomy.qza \
-    --o-visualization qiime2-moving-pictures-tutorial/phylo-qurro_plot.qzv
+    --m-sample-metadata-file sample-metadata.txt \
+    --m-feature-metadata-file taxonomy.qza \
+    --o-visualization phyloRPCA_qurro_plot.qzv
 ```
