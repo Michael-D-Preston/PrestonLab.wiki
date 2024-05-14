@@ -59,8 +59,11 @@ qiime phylogeny align-to-tree-mafft-fasttree \
  --p-n-threads 10
 ```
 > Saved FeatureData[AlignedSequence] to: aligned-rep-seqs.qza
+
 > Saved FeatureData[AlignedSequence] to: masked-aligned-rep-seqs.qza
+
 > Saved Phylogeny[Unrooted] to: unrooted-tree.qza
+
 > Saved Phylogeny[Rooted] to: rooted-tree.qza
 
 
