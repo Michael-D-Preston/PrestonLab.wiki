@@ -85,9 +85,9 @@ qiime gemelli phylogenetic-rpca-with-taxonomy \
 ```
 qiime empress community-plot\
     --i-tree phylo-tree.qza\
-    --i-feature-table ts_feature-table.qza\
+    --i-feature-table table.qza\
     --i-pcoa phylo-ordination.qza\
-    --m-sample-metadata-file sample-metadata.tsv\
+    --m-sample-metadata-file sample-metadata.txt\
     --m-feature-metadata-file phylo-taxonomy.qza\
     --p-filter-missing-features\
     --p-number-of-features 50\
