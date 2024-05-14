@@ -50,10 +50,16 @@ qiime phylogeny align-to-tree-mafft-fasttree \
  --o-tree unrooted-tree.qza \
  --o-rooted-tree rooted-tree.qza \
  --p-n-threads 10
+```
+> Saved FeatureData[AlignedSequence] to: aligned-rep-seqs.qza
+> Saved FeatureData[AlignedSequence] to: masked-aligned-rep-seqs.qza
+> Saved Phylogeny[Unrooted] to: unrooted-tree.qza
+> Saved Phylogeny[Rooted] to: rooted-tree.qza
 
 
+```
 qiime gemelli phylogenetic-rpca-with-taxonomy \
-    --i-table ts_feature-table.qza \
+    --i-table table.qza \
     --i-phylogeny rooted-tree.qza \
     --m-taxonomy-file taxonomy.qza \
     --p-min-feature-count 10 \
@@ -63,8 +69,10 @@ qiime gemelli phylogenetic-rpca-with-taxonomy \
     --o-counts-by-node-tree phylo-tree.qza \
     --o-counts-by-node phylo-table.qza \
     --o-t2t-taxonomy phylo-taxonomy.qza
+```
 
 
+```
 qiime empress community-plot\
     --i-tree phylo-tree.qza\
     --i-feature-table ts_feature-table.qza\
@@ -74,14 +82,18 @@ qiime empress community-plot\
     --p-filter-missing-features\
     --p-number-of-features 50\
     --o-visualization phylo-rpca-empress.qzv
+```
 
+```
 qiime diversity beta-group-significance \
     --i-distance-matrix phylo-distance.qza \
     --m-metadata-file sample-metadata.tsv \
     --m-metadata-column Amd \
     --p-method permanova \
     --o-visualization phylo-BodySite_significance.qzv
+```
 
+```
 qiime qurro loading-plot \
     --i-ranks phylo-ordination.qza \
     --i-table phylo-table.qza \
