@@ -25,6 +25,8 @@ This is the code you'll run, note the copy button --->
 
 ```
 pip install gemelli
+
+pip install empress
 ```
 
 - NOTE: Pip is a phython command, you should have pip access already but if not go download python
