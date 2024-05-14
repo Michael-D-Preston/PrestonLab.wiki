@@ -34,9 +34,34 @@ then in the linux box
 ```
 
 then in qiime2
+
+import your OTU table:
+
 ```
 qiime tools import --input-path OTUbiomv210.biom --type 'FeatureTable[Frequency]' --input-format BIOMV210Format --output-path table.qza
 ```
+> Imported OTUbiomv210.biom as BIOMV210Format to table.qza
+
+
+Import your taxa table:
+
+```
+qiime tools import --type 'FeatureData[Taxonomy]' --input-format HeaderlessTSVTaxonomyFormat --input-path  tax.txt --output-path taxonomy.qza
+```
+> Imported tax.txt as HeaderlessTSVTaxonomyFormat to taxonomy.qza
+
+
+Import your sequence information:
+
+```
+qiime tools import --input-path rep-seqs.fna --type 'FeatureData[Sequence]' --output-path rep-seqs.qza
+```
+> Imported rep-seqs.fna as DNASequencesDirectoryFormat to rep-seqs.qza
+
+
+
+
+
 
 # Citations
 
