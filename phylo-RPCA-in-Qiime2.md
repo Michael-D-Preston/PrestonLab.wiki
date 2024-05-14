@@ -2,6 +2,10 @@ By Angus Ball
 
 # **This page is unfinished**
 
+
+/home/aball/anaconda/envs/qiime2-amplicon-2023.9/lib/python3.8/site-packages/gemelli
+
+preprocessing.py
 ```
 np.seterr(divide = 'ignore', invalid='ignore')
 ```
