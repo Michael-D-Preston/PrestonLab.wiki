@@ -28,6 +28,8 @@
 # H
 ## **The High Profile Computer**
 ### [[The High Profile Computer at UNBC]]
+# N
+## [[Network analysis]]
 # P
 ## **Phyloseq**
 ### [[Making a Phyloseq Object]]
