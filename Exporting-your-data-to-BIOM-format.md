@@ -35,7 +35,7 @@ then in the linux box
 
 then in qiime2
 ```
-qiime tools import --input-path table.from_txt_json.biom --type 'FeatureTable[Frequency]' --input-format BIOMV100Format --output-path table.qza
+qiime tools import --input-path OTUbiomv210.biom --type 'FeatureTable[Frequency]' --input-format BIOMV210Format --output-path table.qza
 ```
 
 # Citations
