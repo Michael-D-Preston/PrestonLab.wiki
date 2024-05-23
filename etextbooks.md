@@ -24,8 +24,8 @@ This is a collated list of free etextbooks that could be useful. If you find som
 - [Introduction to Bash command line](https://wgpages.netlify.app/bash/)
 - [FTP commands](https://www.cs.colostate.edu/helpdocs/ftp.html)
 
-## Michael's personal textbooks
-This is a link to Michaels PERSONAL textbooks not intended to be distributed and only accessed by Michael. Within the list is:
+## personal textbooks
+This is a link to my personal e-textbooks not intended to be distributed and only accessed by Me and not for sharing. Within the list is:
 
 - Essential Cell Biology
 - Environmental and Low Temperature Geochemistry
