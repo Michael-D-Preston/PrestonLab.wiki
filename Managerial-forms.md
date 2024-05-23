@@ -14,6 +14,7 @@ You'll need access to the lab itself:
 You may want access to the:
 - The Greenhouse (EFL) Note: Doug will have to approve all EFL access requests 
 - The autoclave (4-211)
+- The Liquid Nitrogen room (4-120)
 
 ## Field work
 To do field work you'll need to fill out a safety form and vehicle request form that can be found [here](https://www2.unbc.ca/safety/forms)
