@@ -21,6 +21,11 @@ then in the linux box
 
 then in qiime2
 
+```
+conda activate qiime2-amplicon-2024.2
+```
+
+
 import your OTU table:
 
 ```
