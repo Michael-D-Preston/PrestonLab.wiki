@@ -6,6 +6,10 @@ You can follow this tutorial page through, and I'll regularly give papers to rea
 
 [[Bioinformatics reading list]] 
 
+# a note on Primers and NGS sequencing
+
+[[Primers and parabels]]
+
 # Giving data to genome Quebec
 
 1.  So you just got some data? [[Getting data off Genome Quebec]] 
