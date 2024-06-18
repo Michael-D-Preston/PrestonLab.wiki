@@ -100,6 +100,7 @@ qiime empress community-plot\
 
 The important output here is the phylo-rpca-empress.qzv. (Take this and bring it onto your home computer)
 
+These next commands determine the beta group significance across different sample types i.e. it runs a permanova to statistically decide what metadata affects sample composition. Run it on whatever metadata columns you want by changing the command --m-metadata-column #name.
 
 ```
 qiime diversity beta-group-significance \
@@ -118,14 +119,12 @@ qiime diversity beta-group-significance \
     --p-method permanova \
     --o-visualization phyloRPCA_Inoculum_significance.qzv
 ```
-```
-qiime qurro loading-plot \
-    --i-ranks phylo-ordination.qza \
-    --i-table phylo-table.qza \
-    --m-sample-metadata-file sample-metadata.txt \
-    --m-feature-metadata-file taxonomy.qza \
-    --o-visualization phyloRPCA_qurro_plot.qzv
-```
+You'll want to bring the phyloRPCA_Inoculum_significance.qzv and phyloRPCA_Amd_significance.qzv objects onto your home computer.
+
+Once you have all the objects go to (https://view.qiime2.org/)[https://view.qiime2.org/] and drag your objects into the viewer. You can now explore, particularly the phylo-rpca-empress.qzv to see what has happened!. 
+
+
+
 
 
 
@@ -144,6 +143,17 @@ np.seterr(divide = 'ignore', invalid='ignore')
 pip install git+https://github.com/biocore/gemelli.git@jointrpca
 
 /home/aball/anaconda/envs/qiime2-amplicon-2023.9/lib/python3.8/site-packages
+
+You can also look at the log fold change of taxa across sample types with qurro but NOTE THIS CURRENTLY DOES NOT WORK. scripty stats wants me to die so don't install qurro and run this command unless you wanna reinstall qiime2
+
+```
+qiime qurro loading-plot \
+    --i-ranks phylo-ordination.qza \
+    --i-table phylo-table.qza \
+    --m-sample-metadata-file sample-metadata.txt \
+    --m-feature-metadata-file taxonomy.qza \
+    --o-visualization phyloRPCA_qurro_plot.qzv
+```
 
 
 
