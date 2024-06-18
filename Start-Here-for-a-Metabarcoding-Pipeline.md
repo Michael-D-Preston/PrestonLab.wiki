@@ -6,9 +6,9 @@ You can follow this tutorial page through, and I'll regularly give papers to rea
 
 [[Bioinformatics reading list]] 
 
-# a note on Primers and NGS sequencing
+# Read This detailed(ish) introduction to the systematic problems of NGS sequencing and deciding on your primers ...or else
 
-[[Primers and parabels]]
+   - [[Compositionality and You]]
 
 # Giving data to genome Quebec
 
@@ -46,7 +46,6 @@ Sweet you completed DADA2 and all it entails! Time for data analysis.
 
 1. With your data cleaned its time for some analysis
    - First read this as a pretense to metabarcoding data analysis 
-   - [[Compositionality and You]]
    - Then you can start doing some analysis
    - [[Alpha Diversity measurements and tests]]
    - [[Beta Diversity]]
