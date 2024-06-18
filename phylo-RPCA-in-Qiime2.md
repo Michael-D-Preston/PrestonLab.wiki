@@ -1,14 +1,7 @@
 By Angus Ball
 
-# **This page is unfinished**
 
 
-/home/aball/anaconda/envs/qiime2-amplicon-2023.9/lib/python3.8/site-packages/gemelli
-
-preprocessing.py
-```
-np.seterr(divide = 'ignore', invalid='ignore')
-```
 # Introduction
 Welcome to the phylo-rpca tutorial, I've already explained the theory of this in the [[Beta Diversity]] page so go there for a refresher. This tutorial also assumes you have [[Qiime2]] set up. Anyways without further ado...
 
@@ -31,24 +24,30 @@ This is the code you'll run, note the copy button --->
 - start in Qiime2 and run
 
 ```
+conda activate qiime2-amplicon-2024.2
+```
+
+- and run
+
+```
 pip install gemelli
 
 pip install empress
 ```
 
-- NOTE: Pip is a phython command, you should have pip access already but if not go download python
+- NOTE: Pip is a python command, you should have pip access already but if not go download python
 - Then lets load up our data
 
+You need the following information from this tutorial: [[Exporting your data to QIIME2]]
+- Sample data (or the Key data from the phyloseq object) called sample-metadata.txt
+- Taxonomy table called tax.txt
+- OTU table called OTUbiomv210.biom
+- Sequence table called rep-seqs.fna
 
-pip install git+https://github.com/biocore/gemelli.git@jointrpca
 
-/home/aball/anaconda/envs/qiime2-amplicon-2023.9/lib/python3.8/site-packages
+Once you have these loaded into qiime2 (see above tutorial) you can start running the gemelli process!
 
-
-Go read my hamfisted attempt to make qiime2 compatible phyloseq objects and move this object into whatever linux box you're using:
-
-Then activate Qiime2 and run this import command, it should generate a .qza file
-
+This first command generates the phylogenetic tree based on the sequence information we gave
 ```
 qiime phylogeny align-to-tree-mafft-fasttree \
  --i-sequences rep-seqs.qza \
@@ -67,6 +66,8 @@ qiime phylogeny align-to-tree-mafft-fasttree \
 > Saved Phylogeny[Rooted] to: rooted-tree.qza
 
 
+Then we run gemelli and the phylo-rpca itself. 
+
 ```
 qiime gemelli phylogenetic-rpca-with-taxonomy \
     --i-table table.qza \
@@ -82,6 +83,9 @@ qiime gemelli phylogenetic-rpca-with-taxonomy \
 ```
 
 
+But the phylo-rpca isnt viewable really, we need to use empress to make it pretty! So run the next empress command
+You'll also need to bring the phylo-ordination.qza file into your home computer
+
 ```
 qiime empress community-plot\
     --i-tree phylo-tree.qza\
@@ -93,6 +97,9 @@ qiime empress community-plot\
     --p-number-of-features 50\
     --o-visualization phylo-rpca-empress.qzv
 ```
+
+The important output here is the phylo-rpca-empress.qzv. (Take this and bring it onto your home computer)
+
 
 ```
 qiime diversity beta-group-significance \
@@ -119,3 +126,24 @@ qiime qurro loading-plot \
     --m-feature-metadata-file taxonomy.qza \
     --o-visualization phyloRPCA_qurro_plot.qzv
 ```
+
+
+
+
+
+# bits and bobbins I needed to write down somewhere for me, you can ignore this
+
+/home/aball/anaconda/envs/qiime2-amplicon-2023.9/lib/python3.8/site-packages/gemelli
+
+preprocessing.py
+
+```
+np.seterr(divide = 'ignore', invalid='ignore')
+```
+
+pip install git+https://github.com/biocore/gemelli.git@jointrpca
+
+/home/aball/anaconda/envs/qiime2-amplicon-2023.9/lib/python3.8/site-packages
+
+
+
