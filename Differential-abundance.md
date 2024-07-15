@@ -23,7 +23,14 @@ This is useful when trying to interpret ALDEx2 (It explains bland altman, volcan
 
 [ANCOM-BC-2, read me](https://www.nature.com/articles/s41592-023-02092-7)
 
+# ANCOM-BC-2
+
+So what's ANCOM-BC-2's deal? 
+
+ - Multiple comparisons!! This may not sound like a big deal but this is the first program I've encountered that promises it'll do all the comparisons you care about rather than just having a reference taxon and you have to fiddle around with it
 
 # Link
 
-[Aldex2](https://Michael-D-Preston.github.io/PrestonLab/Aldex%20notebook.nb.html)
+[ANCOM-BC-2]
+
+[Aldex2, valid to use, but use ANCOM-BC-2](https://Michael-D-Preston.github.io/PrestonLab/Aldex%20notebook.nb.html)
