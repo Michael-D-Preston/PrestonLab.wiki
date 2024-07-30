@@ -91,7 +91,7 @@ qiime empress community-plot\
     --i-tree phylo-tree.qza\
     --i-feature-table table.qza\
     --i-pcoa phylo-ordination.qza\
-    --m-sample-metadata-file sample-metadata.txt\
+    --m-sample-metadata-file SAM.txt\
     --m-feature-metadata-file taxonomy.qza\
     --p-filter-missing-features\
     --p-number-of-features 50\
@@ -105,7 +105,7 @@ These next commands determine the beta group significance across different sampl
 ```
 qiime diversity beta-group-significance \
     --i-distance-matrix phylo-distance.qza \
-    --m-metadata-file sample-metadata.txt \
+    --m-metadata-file SAM.txt \
     --m-metadata-column Amd \
     --p-method permanova \
     --o-visualization phyloRPCA_Amd_significance.qzv
@@ -114,7 +114,7 @@ qiime diversity beta-group-significance \
 ```
 qiime diversity beta-group-significance \
     --i-distance-matrix phylo-distance.qza \
-    --m-metadata-file sample-metadata.txt \
+    --m-metadata-file SAM.txt \
     --m-metadata-column Inoculum\
     --p-method permanova \
     --o-visualization phyloRPCA_Inoculum_significance.qzv
