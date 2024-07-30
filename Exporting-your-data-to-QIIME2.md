@@ -52,8 +52,8 @@ qiime tools import --input-path rep-seqs.fna --type 'FeatureData[Sequence]' --ou
 Import your metadata:
 ```
 qiime metadata tabulate \
-    --m-input-file sample-metadata.txt \
-    --o-visualization sample-metadata.qzv
+    --m-input-file SAM.txt \
+    --o-visualization SAM.qzv
 ```
 > Saved Visualization to: sample-metadata.qzv
 
