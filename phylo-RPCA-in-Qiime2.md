@@ -100,6 +100,8 @@ qiime empress community-plot\
 
 The important output here is the phylo-rpca-empress.qzv. (Take this and bring it onto your home computer)
 
+Hey if you are getting weird sample not existing errors try --m-feature-metadata-file phylo-taxonomy.qza or --p-ignore-missing-samples
+
 These next commands determine the beta group significance across different sample types i.e. it runs a permanova to statistically decide what metadata affects sample composition. Run it on whatever metadata columns you want by changing the command --m-metadata-column #name.
 
 ```
