@@ -9,7 +9,7 @@ To get access to the lab you will need to request key-card access using [this fo
 
 You'll need access to the lab itself:
 - lab (4-403)
-- lab (4-209)
+- lab (4-409)
 
 You may want access to the:
 - The Greenhouse (EFL) Note: Doug will have to approve all EFL access requests 
