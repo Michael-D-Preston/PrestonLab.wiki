@@ -22,6 +22,6 @@ Here is a list of housekeeping lab files
 
 # Looking for a facility to send samples?
 
-Finding a facility to send samples to can be rough, Nals ...exists at UNBC, but there are certainly other options like the (BC environmental lab, which is a good place to start looking)[https://www2.gov.bc.ca/gov/content/environment/research-monitoring-reporting/research/bc-environmental-lab].
+Finding a facility to send samples to can be rough, Nals ...exists at UNBC, but there are certainly other options like the [BC environmental lab, which is a good place to start looking](https://www2.gov.bc.ca/gov/content/environment/research-monitoring-reporting/research/bc-environmental-lab).
 
-The (research facility navigator can search for facilities all across canada!)[https://navigator.innovation.ca/en/about-navigator]
+The [research facility navigator can search for facilities all across canada!](https://navigator.innovation.ca/en/about-navigator)
