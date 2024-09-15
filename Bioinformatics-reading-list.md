@@ -65,3 +65,26 @@ This is useful when trying to interpret ALDEx2 (It explains bland altman, volcan
 # Functional annotation
 
 [Inferring microbiota functions from taxonomic genes: a review](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giab090/6505123)
+
+
+# Network analysis
+
+## Barest of minimum:
+
+Also give this bad boy a proper read for a comparison of network analysis methods: [Network analysis methods for studying microbial communities: A mini review](https://www.csbj.org/article/S2001-0370(21)00182-3/fulltext)
+
+I've decided the package to use is NetCoMi, mostly for it's ability for comparative network analysis. If you plan on using this program go read the paper: [NetCoMi: network construction and comparison for microbiome data in R](https://academic.oup.com/bib/article/22/4/bbaa290/6017455)
+
+And as much as you emotionally can of the [supplementary data](https://academic.oup.com/bib/article/22/4/bbaa290/6017455#supplementary-data)
+ 
+## Shocker network analysis s hard, here are some other resources
+
+This is a good paper for an oversight of what network analysis actually is (Read this paper first): [Connect the dots: sketching out microbiome interactions through networking approaches](https://www.oaepublish.com/articles/mrr.2023.25)
+
+Go watch this youtube video for a verbal explanation of network analysis: [From hairballs to hypotheses: network analysis... - Karoline Faust - MICROBIOME - ISMB/ECCB 2023](https://www.youtube.com/watch?v=LuhrWf9t_oM)
+
+[Open challenges for microbial network construction and analysis](https://academic.oup.com/ismej/article/15/11/3111/7474352)
+
+I'm so sorry... This is 19 pages of heavy hard text. I take no joy in making it a required reading and yet it is. Mercy: [From diversity to complexity: Microbial networks in soils](https://www.sciencedirect.com/science/article/pii/S003807172200061X?via%3Dihub)
+
+
