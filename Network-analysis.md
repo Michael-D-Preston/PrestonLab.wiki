@@ -17,7 +17,7 @@ I've decided the package to use is NetCoMi, mostly for it's ability for comparat
 
 And as much as you emotionally can of the [supplementary data](https://academic.oup.com/bib/article/22/4/bbaa290/6017455#supplementary-data)
  
-## Shocker network analysis s hard, here are some other resources
+## Shocker network analysis is hard, here are some other resources
 
 This is a good paper for an oversight of what network analysis actually is (Read this paper first): [Connect the dots: sketching out microbiome interactions through networking approaches](https://www.oaepublish.com/articles/mrr.2023.25)
 
