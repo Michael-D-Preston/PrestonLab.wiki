@@ -44,7 +44,7 @@ So what's ANCOM-BC-2's deal?
 
 # Link
 
-[ANCOMBC2 Comparing two groups](https://github.com/Michael-D-Preston/PrestonLab/blob/main/docs/ANCOMBC_twogroups.nb.html)
+[ANCOMBC2 Comparing two groups](https://Michael-D-Preston.github.io/PrestonLab/ANCOMBC_twogroups.nb.html)
 
 [ANCOMBC2 Comparing three groups]
 
