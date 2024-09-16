@@ -44,6 +44,8 @@ So what's ANCOM-BC-2's deal?
 
 # Link
 
-[ANCOM-BC-2]
+[ANCOMBC2 Comparing two groups](https://github.com/Michael-D-Preston/PrestonLab/blob/main/docs/ANCOMBC_twogroups.nb.html)
+
+[ANCOMBC2 Comparing three groups]
 
 [Aldex2, valid to use, but use ANCOM-BC-2](https://Michael-D-Preston.github.io/PrestonLab/Aldex%20notebook.nb.html)
