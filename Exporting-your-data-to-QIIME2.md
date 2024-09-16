@@ -9,22 +9,24 @@ First you need [Keemei](https://keemei.qiime2.org/). download this package and f
 # Getting otu and taxonomy tables
 then go to your linux box and download [biomformat](https://biom-format.org/index.html). PS. pip is a python command so you should have access but if you don't get rekt
 
-Then in R 
+
+Then in R follow this tutorial
+
+[Very painfully preparing your phyloseq object for qiime2](https://michael-d-preston.github.io/PrestonLab/Moving%20samples%20to%20qiime2.nb.html)
 
 
-
-
-then in the linux box
+then bring all these folders into the linux box and run the following command
 ```
  biom convert -i OTU.txt -o OTUbiomv210.biom --table-type="OTU table" --to-hdf5
 ```
 
-then in qiime2
+then load up qiime2
 
 ```
 conda activate qiime2-amplicon-2024.2
 ```
 
+and start running these commands
 
 import your OTU table:
 
