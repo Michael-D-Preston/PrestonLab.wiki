@@ -1,7 +1,5 @@
 By Angus Ball
 
-# **This page is unfinished**
-
 
 # Introduction
 
@@ -50,4 +48,7 @@ Hub node - A node that has more connectivity within the network than other nodes
 
 Keystone node - A node crucial for the observed network structure, meaning that removing this node from the network alters significatively its layout. Not all hub nodes are keystones and vice versa, as the definition of the two differs significantly. Brute force leave-one-out approaches can be used to detect this type of node
 
+# Uhm goodluck, PS hopefully you have access to a super computer (especially for the last test)
+
+[NetCoMi](https://Michael-D-Preston.github.io/PrestonLab/NetCoMi.nb.html)
 
