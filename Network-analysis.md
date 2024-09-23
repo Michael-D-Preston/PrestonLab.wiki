@@ -9,6 +9,8 @@ Are you surprised?? I'm not, network analysis should be interpreted even more ca
 
 ## Barest of minimum:
 
+This is a good paper for an oversight of what network analysis actually is (Read this paper first): [Connect the dots: sketching out microbiome interactions through networking approaches](https://www.oaepublish.com/articles/mrr.2023.25)
+
 Also give this bad boy a proper read for a comparison of network analysis methods: [Network analysis methods for studying microbial communities: A mini review](https://www.csbj.org/article/S2001-0370(21)00182-3/fulltext)
 
 I've decided the package to use is NetCoMi, mostly for it's ability for comparative network analysis. If you plan on using this program go read the paper: [NetCoMi: network construction and comparison for microbiome data in R](https://academic.oup.com/bib/article/22/4/bbaa290/6017455)
@@ -17,7 +19,6 @@ And as much as you emotionally can of the [supplementary data](https://academic.
  
 ## Shocker network analysis is hard, here are some other resources
 
-This is a good paper for an oversight of what network analysis actually is (Read this paper first): [Connect the dots: sketching out microbiome interactions through networking approaches](https://www.oaepublish.com/articles/mrr.2023.25)
 
 Go watch this youtube video for a verbal explanation of network analysis: [From hairballs to hypotheses: network analysis... - Karoline Faust - MICROBIOME - ISMB/ECCB 2023](https://www.youtube.com/watch?v=LuhrWf9t_oM)
 
