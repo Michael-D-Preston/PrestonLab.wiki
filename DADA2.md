@@ -61,6 +61,10 @@ And when you're ready you can use the true script with the correct code when run
 
 18S sequences are a bit different, here are the test and real code chunks:
 
+Heres an 18S example for **Long read seq**: [DADA2 18S long read run](https://Michael-D-Preston.github.io/PrestonLab/DADA2-notebook-Pacbio-long-read.html)
+
+Want a quick reference for IDtaxa? here you go: [Assigning taxonomy with IDTAXA](https://Michael-D-Preston.github.io/PrestonLab/Assigning%20taxonomy%20with%20IDTAXA.nb.html)
+
 # References 
 For this section please reference:
 
