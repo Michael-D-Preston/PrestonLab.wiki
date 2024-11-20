@@ -148,11 +148,17 @@ top
 >output: 
 
     PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+
  169285 aball     20   0   20080   4608   3456 R   0.7   0.0   0:00.05 top
+
       1 root      20   0  171308  13452   9216 S   0.0   0.0   0:37.00 systemd
+
       2 root      20   0       0      0      0 S   0.0   0.0   0:06.00 kthreadd
+
       3 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_gp
+
       4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_par_gp
+
       5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 slub_flushwq
 
 
