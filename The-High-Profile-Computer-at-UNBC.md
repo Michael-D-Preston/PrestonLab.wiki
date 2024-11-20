@@ -55,7 +55,9 @@ sinfo
 ```
 
 >PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST
+
 >defq*        up   infinite      1  down* compute3
+
 >defq*        up   infinite     15   idle compute[1-2,4-16]
 
 to see if any of the compute clusters are active (and then don't choose to go to that one)
@@ -113,6 +115,7 @@ R
 ```
 
 > output:
+
 R version 4.4.1 (2024-06-14) -- "Race for Your Life"
 Copyright (C) 2024 The R Foundation for Statistical Computing
 Platform: x86_64-redhat-linux-gnu
@@ -136,4 +139,34 @@ And you're in! you can now act like this is R (because it is!)
 I'll see you next episode when I figure out how to run R and the data2 pipeline!
 
 
+PS. really do a quick runthrough of bash commands, if you wanna see how long your process has been running or how many clusters its using, feel free to do:
 
+```
+top
+```
+
+>output: 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 169285 aball     20   0   20080   4608   3456 R   0.7   0.0   0:00.05 top
+      1 root      20   0  171308  13452   9216 S   0.0   0.0   0:37.00 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:06.00 kthreadd
+      3 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_gp
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_par_gp
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 slub_flushwq
+
+
+PID is the task ID
+
+user is uh you
+
+Don't know what PR and PR, NI, VIRT, RES, SHR, S are, but % CPUs is how many cpus youre using! 100% = 1 cpu, 1500% is 15 CPUS!!.
+
+%Mem is memory usage
+
+TIME is how long your program has been running in minutes:seconds.miliseconds
+
+Command is what youre running, you'll probably see R 
+
+
+**Note:** if you want to see R here you have to run the top command in bash WHILE youre running R. HOW! easy, just load up another instance of putty and login like normal, go to the same cluster and see! 
