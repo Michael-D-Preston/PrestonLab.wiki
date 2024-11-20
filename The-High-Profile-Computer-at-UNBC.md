@@ -147,9 +147,9 @@ top
 
 >output: 
 
-    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
 
- 169285 aball     20   0   20080   4608   3456 R   0.7   0.0   0:00.05 top
+      169285 aball     20   0   20080   4608   3456 R   0.7   0.0   0:00.05 top
 
       1 root      20   0  171308  13452   9216 S   0.0   0.0   0:37.00 systemd
 
