@@ -9,6 +9,9 @@ The minutia of this is a bit hairy but put simply, PCA is a form of PCoA BUT PCA
 Briefly, the Aitchison's distance is a pure Euclidian distance that has been calculated for data that has been clr transformed; therefore, the Aitchison's distance used with PCA (since we are using a Euclidian distance) fully addresses the compositionality of the sample. Aswell, the Aitchison's distance does not decrease if additional taxa are observed, meaning there is [higher reproducibility across studies/primer sets](https://repository.library.noaa.gov/view/noaa/20157). However, because you read [[Compositionality and You]] you know that the clr transformation (using pseudocounts) does not address sparsity very well so we will use the robust clr transformation before applying the Euclidian distance in our PCA. This is referred to as [Robust PCA (RPCA).](https://journals.asm.org/doi/epub/10.1128/msystems.00050-22)
 As quick comparisons bray-Curtis uses abundance data (very obviously wrong with compositional datasets), and Jaccard uses presence/absence data (poor choice for our sparse dataset)
 
+## standard shapes and saddness
+Sometimes PCA's create regular shapes due to problems with their calculation. A common shape is the horseshoe! Whereby dissimilar samples are placed close together because they have very VERY few common features. GO read this paper to understand this phenomenon: [Uncovering the horseshoe effect in Microbial Analysis](https://journals.asm.org/doi/10.1128/msystems.00166-16)
+
 # So whats to be done?
 Follow the first link for a relatively simple RPCA that you can using with minimal computing power
 OR read on...
