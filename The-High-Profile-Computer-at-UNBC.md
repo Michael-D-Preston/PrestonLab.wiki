@@ -176,3 +176,10 @@ Command is what youre running, you'll probably see R
 
 
 **Note:** if you want to see R here you have to run the top command in bash WHILE youre running R. HOW! easy, just load up another instance of putty and login like normal, go to the same cluster and see! 
+
+
+# How to download packages 
+
+Unfinished
+
+On main compute node, module load 4/4.3.0 then R then download see service request ticket
