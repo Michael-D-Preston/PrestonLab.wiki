@@ -182,4 +182,4 @@ Command is what youre running, you'll probably see R
 
 Unfinished
 
-On main compute node, module load 4/4.3.0 then R then download see service request ticket
+On main compute node, module load r/4.3.0 then R then download see service request ticket
