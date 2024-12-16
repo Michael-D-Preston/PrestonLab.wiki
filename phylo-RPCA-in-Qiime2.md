@@ -158,4 +158,42 @@ qiime qurro loading-plot \
 ```
 
 
-
+```
+qiime diversity beta-group-significance \
+    --i-distance-matrix phylo-distance.qza \
+    --m-metadata-file SAM.txt \
+    --m-metadata-column Species\
+    --p-method permanova \
+    --o-visualization phyloRPCA_Species_significance.qzv
+```
+```
+qiime diversity beta-group-significance \
+    --i-distance-matrix phylo-distance.qza \
+    --m-metadata-file SAM.txt \
+    --m-metadata-column Compaction\
+    --p-method permanova \
+    --o-visualization phyloRPCA_Compaction_significance.qzv
+```
+```
+qiime diversity beta-group-significance \
+    --i-distance-matrix phylo-distance.qza \
+    --m-metadata-file SAM.txt \
+    --m-metadata-column Matter\
+    --p-method permanova \
+    --o-visualization phyloRPCA_Matter_significance.qzv
+```
+```
+get phyloRPCA_Matter_significance.qzv
+```
+```
+get phyloRPCA_Compaction_significance.qzv
+```
+```
+get phyloRPCA_Species_significance.qzv
+```
+```
+get phylo-rpca-empress.qzv
+```
+```
+get phylo-ordination.qza
+```
