@@ -92,7 +92,7 @@ qiime empress community-plot\
     --i-feature-table table.qza\
     --i-pcoa phylo-ordination.qza\
     --m-sample-metadata-file SAM.txt\
-    --m-feature-metadata-file taxonomy.qza\
+    --m-feature-metadata-file phylo-taxonomy.qza\
     --p-filter-missing-features\
     --p-number-of-features 50\
     --o-visualization phylo-rpca-empress.qzv
