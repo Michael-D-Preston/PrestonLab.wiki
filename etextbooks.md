@@ -22,6 +22,7 @@ This is a collated list of free etextbooks that could be useful. If you find som
 ## General Programing 
 - [Command-line bootcamp](http://korflab.ucdavis.edu/bootcamp.html)
 - [Introduction to Bash command line](https://wgpages.netlify.app/bash/)
+- [More Bash knowledge from SFU](https://mint.westdri.ca/bash/top_intro)
 - [FTP commands](https://www.cs.colostate.edu/helpdocs/ftp.html)
 
 ## personal textbooks
