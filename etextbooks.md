@@ -24,7 +24,7 @@ This is a collated list of free etextbooks that could be useful. If you find som
 - [Introduction to Bash command line](https://wgpages.netlify.app/bash/)
 - [More Bash knowledge from SFU](https://mint.westdri.ca/bash/top_intro)
 - [FTP commands](https://www.cs.colostate.edu/helpdocs/ftp.html)
-- [Bash Regular expressions](https://www.regular-expressions.info/)
+- [Regular expressions](https://www.regular-expressions.info/)
 
 ## personal textbooks
 This is a link to my personal e-textbooks not intended to be distributed and only accessed by Me and not for sharing. Within the list is:
