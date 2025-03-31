@@ -59,6 +59,7 @@ All in all DivNet seems to be a good, widely used, well documented, balance betw
 
 # Link
 
+[Alpha diversity, this time not silly!](https://Michael-D-Preston.github.io/PrestonLab/Alpha_Diversity_estimation_310325.nb.html)
 
 [Deprecated, there is a better way to run betta, will fix soon enough...](https://Michael-D-Preston.github.io/PrestonLab/Alpha_Diversity_estimation.html)
 
