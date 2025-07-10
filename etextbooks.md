@@ -6,6 +6,8 @@ This is a collated list of free etextbooks that could be useful. If you find som
 ## Stats texts books
 
 - [Introduction to machine learning (random forests)](https://cambiotraining.github.io/intro-machine-learning/index.html)
+- [Linear mixed models in lme4](https://lme4.r-forge.r-project.org/book/)
+
 
 ## Biology textbooks
 
