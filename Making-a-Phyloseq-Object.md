@@ -17,7 +17,7 @@ This tutorial assumes someone has given you a textfile containing the taxonomy a
 
 [How to make a phyloseq object](https://Michael-D-Preston.github.io/PrestonLab/Importing%20data%20from%20DADA2%20via%20Phyloseq%20one%20sample.nb.html)
 
-[How to make a phyloseq object using multiple OTU tables](https://Michael-D-Preston.github.io/PrestonLab/Importing%20data%20from%20DADA2%20via%20Phyloseq.nb.html)
+[DEPRICATED (i.e. dont use)](https://Michael-D-Preston.github.io/PrestonLab/Importing%20data%20from%20DADA2%20via%20Phyloseq.nb.html)
 
 [DEPRICATED (i.e. dont use)](https://Michael-D-Preston.github.io/PrestonLab/Creating_a_Phyloseq_Object.html)
 
