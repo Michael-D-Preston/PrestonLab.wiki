@@ -45,7 +45,7 @@ Out of the frying pan eh? Time to introduce Qiime2
 
 IF you haven't gathered by now if the code isn't working my professionalism within this documentation kinda takes a hit. QIIME2 broke me. You gotta do what you gotta do for the phylo-RPCA, but heres a little rant bc I was angry.
 
-QIIME2 FUCKING SUCKS. It's harder to read, its command line so inherently less user friendly, but what pisses me off most (ignoring the fact i have sunk days into qiime2 now) is that i kinda forces you into just using qiime2. There is very little functionality or documentation on how to import data into qiime2 unless you are starting from the raw sequence files. Qiime2 has the ability to run up to date versions of dada2 so technically you can just rerun your whole analysis to run the phylo-rpca and if you do power to you but currently it aint worth it. PLUS the possibility you have one slight variable change and you have two different dataset. In theory you can take your qiime2 data and convert it to R easily but trust is low right now. 
+QIIME2 SUCKS. It's harder to read, its command line so inherently less user friendly, but what annoys me most (ignoring the fact i have sunk days into qiime2 now) is that i kinda forces you into just using qiime2. There is very little functionality or documentation on how to import data into qiime2 unless you are starting from the raw sequence files. Qiime2 has the ability to run up to date versions of dada2 so technically you can just rerun your whole analysis to run the phylo-rpca and if you do power to you but currently it aint worth it. In theory you can take your qiime2 data and convert it to R easily but trust is low right now. 
 
 
 [[Qiime2]]
