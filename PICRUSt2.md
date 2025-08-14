@@ -48,9 +48,9 @@ This is the code you'll run, note the copy button --->
 Load up your linux box and install picrust
 
 ```
-wget https://github.com/picrust/picrust2/archive/v2.5.2.tar.gz
-tar xvzf  v2.5.2.tar.gz
-cd picrust2-2.5.2/
+wget https://github.com/picrust/picrust2/archive/v2.6.2.tar.gz
+tar xvzf  v2.6.2.tar.gz
+cd picrust2-2.6.2/
 conda env create -f picrust2-env.yaml
 conda activate picrust2
 pip install --editable .
